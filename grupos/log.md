@@ -168,3 +168,4 @@
 | 2026-11-26 14:10 | Autista não tem cara. | pacientes | pulado: entrada da página ainda em análise pelos admins | https://www.facebook.com/groups/347365089274085/ |
 | 2026-11-26 14:12 | Reflexão sobre autismo (10,2 mil) | pacientes (CNS "por onde começar", CTA TERAPIA) | publicado (tentativa 1) | https://www.facebook.com/groups/289815205873451/ |
 | 2026-11-26 14:12 | grupos_publica_direto de pacientes | escolha | todos receberam post há < 3 dias; usado grupo em aquecimento (entrou hoje 12:50) | - |
+| 2026-11-29 14:45 | Neuropsicopedagogia (22,2 mil) | profissionais (VAGA neuropsicopedagogos) | publicado (tentativa 1) | https://www.facebook.com/groups/1828727610733931/ |
