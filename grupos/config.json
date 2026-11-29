@@ -266,6 +266,13 @@
       "link": "https://www.facebook.com/groups/NEUROPSICOLOGIA.NEUROPSICOPEDAGOGIA/",
       "entrou": "2026-11-26",
       "obs": "2,9 mil, ~4 posts/dia, grupo de estudos, sem regras"
+    },
+    {
+      "nome": "Oportunidades Fonoaudiologia RJ",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/141981976225025/",
+      "entrou": "2026-11-29",
+      "obs": "7,4 mil, grupo de vagas, 38 posts/mês; regra pede info completa da vaga (endereço RJ)"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -443,6 +450,12 @@
       "categoria": "mães atípicas",
       "link": "https://www.facebook.com/groups/665319446130006/",
       "entrou": "2026-11-26"
+    },
+    {
+      "nome": "Dislexia & Pais",
+      "link": "https://www.facebook.com/groups/dislexia.e.pais/",
+      "entrou": "2026-11-29",
+      "obs": "16,5 mil, 38 posts/mês, regra só pede gentileza"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",

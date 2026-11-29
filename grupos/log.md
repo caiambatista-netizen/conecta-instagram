@@ -169,3 +169,5 @@
 | 2026-11-26 14:12 | Reflexão sobre autismo (10,2 mil) | pacientes (CNS "por onde começar", CTA TERAPIA) | publicado (tentativa 1) | https://www.facebook.com/groups/289815205873451/ |
 | 2026-11-26 14:12 | grupos_publica_direto de pacientes | escolha | todos receberam post há < 3 dias; usado grupo em aquecimento (entrou hoje 12:50) | - |
 | 2026-11-29 14:45 | Neuropsicopedagogia (22,2 mil) | profissionais (VAGA neuropsicopedagogos) | publicado (tentativa 1) | https://www.facebook.com/groups/1828727610733931/ |
+| 2026-11-29 14:46 | Oportunidades Fonoaudiologia RJ (7,4 mil, grupo de vagas, 38 posts/mês) | entrada (profissionais) | aprovado na hora | https://www.facebook.com/groups/141981976225025/ |
+| 2026-11-29 14:46 | Dislexia & Pais (16,5 mil, 38 posts/mês, regra só pede gentileza) | entrada (pacientes) | aprovado na hora | https://www.facebook.com/groups/dislexia.e.pais/ |
