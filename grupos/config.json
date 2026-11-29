@@ -719,6 +719,10 @@
     {
       "data": "2026-11-29",
       "texto": "Pacientes: 0 comentários em 16 posts aprovados (26–28/11), mesmo com 401 visualizações (TOD). O CTA 'comenta TERAPIA' não converte em grupo de mães; medir pelo Messenger/site e testar outro CTA (ex.: pergunta aberta sem palavra-chave). Grupos pausados (Autismo em palavras, ABA - Autismo) seguiram recebendo post em 26/11: conferir grupos_pausados antes de postar."
+    },
+    {
+      "data": "2026-11-29",
+      "texto": "Posts manuais do Caiam (ex.: 28/11 em Vagas para Psicólogos Brasil e Fonoaudiologia 24036518751) não entram no log: sempre conferir /groups/<id>/my_posted_content antes de postar. Posts que somem (Psicopedagogia 26/11, PSICOLOGIA ψ) = possível remoção: usar esses grupos por último. Pacientes: testado CTA 'me chama no privado que eu te ajudo a encontrar' + abertura com pergunta de identificação (PAC-pergunta-cta-privado-v1, Autismo não se cura 29/11 17:45); medir no Messenger."
     }
   ],
   "grupos_publica_direto": {
