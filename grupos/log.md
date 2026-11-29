@@ -171,3 +171,4 @@
 | 2026-11-29 14:45 | Neuropsicopedagogia (22,2 mil) | profissionais (VAGA neuropsicopedagogos) | publicado (tentativa 1) | https://www.facebook.com/groups/1828727610733931/ |
 | 2026-11-29 14:46 | Oportunidades Fonoaudiologia RJ (7,4 mil, grupo de vagas, 38 posts/mês) | entrada (profissionais) | aprovado na hora | https://www.facebook.com/groups/141981976225025/ |
 | 2026-11-29 14:46 | Dislexia & Pais (16,5 mil, 38 posts/mês, regra só pede gentileza) | entrada (pacientes) | aprovado na hora | https://www.facebook.com/groups/dislexia.e.pais/ |
+| 2026-11-29 15:46 | Derepente mãe de autista.! (20 mil) | pacientes (CNS "pergunta tarde da noite", CTA TERAPIA) | publicado (tentativa 1) | https://www.facebook.com/groups/732537100724522/ |
