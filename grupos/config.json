@@ -18,7 +18,8 @@
       "categoria": "neuropsicopedagogos",
       "link": "https://www.facebook.com/groups/1828727610733931/",
       "prioridade": true,
-      "comentarios_por_post_21a24": 27.0
+      "comentarios_por_post_21a24": 27.0,
+      "comentarios_por_post_26a28": 17.0
     },
     {
       "nome": "Psicopedagogia e psicologia na Educação PNPE",
@@ -58,7 +59,8 @@
       "categoria": "psicólogos",
       "prioridade": true,
       "comentarios_por_post_21a24": 22.2,
-      "link": "https://www.facebook.com/groups/1090015912535279/"
+      "link": "https://www.facebook.com/groups/1090015912535279/",
+      "comentarios_por_post_26a28": 97.0
     },
     {
       "nome": "Vagas para Psicologo SP",
@@ -107,7 +109,8 @@
       "nome": "Psicopedagogos",
       "categoria": "psicopedagogos",
       "link": "https://www.facebook.com/groups/244318332309163/",
-      "prioridade": true
+      "prioridade": true,
+      "comentarios_por_post_26a28": 15.0
     },
     {
       "nome": "Monte sua clínica - Psicólogo online",
@@ -273,6 +276,21 @@
       "link": "https://www.facebook.com/groups/141981976225025/",
       "entrou": "2026-11-29",
       "obs": "7,4 mil, grupo de vagas, 38 posts/mês; regra pede info completa da vaga (endereço RJ)"
+    },
+    {
+      "nome": "NEUROPSICOLOGIA (8,8 mil)",
+      "categoria": "neuropsicólogos",
+      "link": "https://www.facebook.com/groups/neuropsicologia.pi/",
+      "prioridade": true,
+      "comentarios_por_post_26a28": 47.0,
+      "obs": "entrou 25/11; 'Vagas pra neuropsicólogos...' 26/11 = 47 coment."
+    },
+    {
+      "nome": "Psicopedagogia Brasil",
+      "categoria": "psicopedagogos",
+      "prioridade": true,
+      "comentarios_por_post_26a28": 10.0,
+      "obs": "link a confirmar; post VAGA 28/11 = 10 coment. em <24h"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -631,34 +649,47 @@
       "nome": "Psicologia Geral",
       "motivo": "2 posts aprovados (23 e 25/11) e 0 comentários",
       "desde": "2026-11-25"
+    },
+    {
+      "nome": "Mães com filhos com TDAH, ansiedade, hiperativos",
+      "motivo": "≥2 posts aprovados (26–28/11) e 0 comentários",
+      "desde": "2026-11-29"
+    },
+    {
+      "nome": "TERAPEUTAS OCUPACIONAIS",
+      "motivo": "≥2 posts aprovados (26–28/11) e 0 comentários",
+      "desde": "2026-11-29",
+      "obs": "nome em CAIXA ALTA no Facebook; não confundir com 'Terapeutas Ocupacionais' (prioridade). 2 posts em 26/11 com 13 min de diferença"
     }
   ],
   "textos_campeoes": {
-    "atualizado": "2026-11-25",
-    "obs": "Imitar o formato/ritmo; nunca copiar idêntico.",
+    "atualizado": "2026-11-29",
+    "obs": "Imitar o formato/ritmo; nunca copiar idêntico. Janela 26–28/11.",
     "profissionais": [
       {
-        "grupo": "Neuropsicopedagogia",
-        "comentarios": 145,
-        "visualizacoes": 2643,
-        "data": "2026-11-24",
-        "inicio": "VAGA: neuropsicopedagogos que atendem online 💚 Tem chegado aqui muita família procurando avaliação e intervenção neuropsicopedagógica para crianças com dificuldade de aprendizagem, TDAH e TEA. E nem sempre a gente tem profissional suficiente pra encaminhar."
+        "grupo": "Vagas para Psicólogos Brasil",
+        "comentarios": 97,
+        "visualizacoes": 2242,
+        "data": "2026-11-28",
+        "inicio": "VAGA: psicólogos(as) que atendem online 💚 A Conecta Terapias está ampliando sua rede de profissionais para aproximar pessoas que procuram atendimento psicológico online de psicólogos compatíveis. Temos recebido procura de pessoas que querem começar terapia, mas muitas ainda não sabem por onde iniciar."
       },
       {
-        "grupo": "PSICOPEDAGOGIA & APRENDIZAGEM",
-        "comentarios": 103,
-        "visualizacoes": 3416,
-        "data": "2026-11-24",
-        "inicio": "VAGA: psicopedagogos que atendem online 💚 Todo dia chegam famílias procurando ajuda com leitura, escrita e atenção das crianças, e psicopedagogia está entre as áreas mais pedidas na Conecta Terapias. Por isso estamos abrindo espaço para mais psicopedagogos atenderem pessoas de todo o Brasil, 100% online."
+        "grupo": "NEUROPSICOLOGIA (neuropsicologia.pi)",
+        "comentarios": 47,
+        "visualizacoes": 1619,
+        "data": "2026-11-26",
+        "inicio": "Vagas pra neuropsicólogos e psicólogos que fazem avaliação neuropsicológica. A procura por avaliação (TDAH, TEA, dificuldades de aprendizagem, adultos e crianças) está alta, e muita família não sabe onde encontrar quem faça. Na Conecta Terapias, você recebe os encaminhamentos compatíveis com sua área, e decide se aceita.",
+        "alerta": "o post original dizia 'área e região, online ou presencial' — proibido (Conecta é 100% online). Não repetir esse trecho."
       }
     ],
     "pacientes": [
       {
-        "grupo": "AUTISTA, TEA, TDAH e NEURODIVERGENTES",
-        "comentarios": 2,
-        "visualizacoes": 95,
-        "data": "2026-11-22",
-        "inicio": "Você não precisa descobrir qual profissional procurar sozinho(a). 💚 Psicólogo, neuropsicólogo, fonoaudiólogo ou terapeuta ocupacional? Quando a dúvida aparece, a Conecta Terapias ajuda a encontrar quem faz sentido para a sua necessidade, com registro verificado e conversa direta."
+        "grupo": "TOD Transtorno Desafiante Opositor e TDAH",
+        "comentarios": 0,
+        "visualizacoes": 401,
+        "data": "2026-11-26",
+        "obs": "0 comentários em todos os posts de pacientes; escolhido pelo alcance",
+        "inicio": "Quem convive com TDAH ou TOD em casa sabe: o mais cansativo nem sempre é o comportamento, é não saber por onde começar a procurar ajuda. 💚 Psicólogo, neuropsicopedagogo, terapeuta ocupacional? Muitas famílias passam meses nessa dúvida, indo de indicação em indicação."
       }
     ]
   },
@@ -674,6 +705,14 @@
     {
       "data": "2026-11-25",
       "texto": "Pacientes: 0 comentários em 29 posts aprovados de 23–25/11 (visualizações 0–68/post). A regra '≥2 aprovados e 0 comentários → pausar' vai esvaziar a lista de pacientes; medir pacientes por visualizações e mensagens no Messenger, não só por comentário. Grupos pausados ainda receberam post (ex.: 'Eu sou mãe de um autista' em 25/11): a rodada precisa checar grupos_pausados antes de postar."
+    },
+    {
+      "data": "2026-11-29",
+      "texto": "26–28/11 (prof.): 'VAGA: <especialidade> que atendem online 💚' = 19,0 coment./post aprovado (10 posts, 190 coment.), contra aberturas com pergunta/direta ('FONOAUDIÓLOGOS(AS), uma pergunta...', 'Você é X e atende online?') 3,1, 'VAGA NA REDE' 7,5 e 'OPORTUNIDADE' 0. Nenhum formato novo superou o VAGA. Em 28/11 metade dos posts fugiu do VAGA e rendeu 0–2 coment. mesmo com 93–329 visualizações. Voltar ao VAGA puro com demanda concreta no 2º parágrafo."
+    },
+    {
+      "data": "2026-11-29",
+      "texto": "Pacientes: 0 comentários em 16 posts aprovados (26–28/11), mesmo com 401 visualizações (TOD). O CTA 'comenta TERAPIA' não converte em grupo de mães; medir pelo Messenger/site e testar outro CTA (ex.: pergunta aberta sem palavra-chave). Grupos pausados (Autismo em palavras, ABA - Autismo) seguiram recebendo post em 26/11: conferir grupos_pausados antes de postar."
     }
   ],
   "grupos_publica_direto": {
@@ -707,7 +746,6 @@
     "mãe de crianças com autismo": "pac",
     "Autismo e deficiência intelectual eplepsia": "pac",
     "Psicopedagogia (7,4 mil) /groups/430757442223411/": "prof",
-    "Mães com filhos com TDAH, ansiedade, hiperativos": "pac",
     "Fonoaudiologia (5,6 mil) /groups/24036518751/": "prof",
     "Autismo em palavras 123 (34,7 mil) /groups/1669590680068730/": "pac",
     "GRUPO TERAPIA COGNITIVO-COMPORTAMENTAL . TCC /groups/312814832126082/": "prof",
