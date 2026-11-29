@@ -1,0 +1,464 @@
+{
+  ".github/workflows/metricas.yml": {
+    "mtime": 1794508651.442179,
+    "seen": 1795975634.074906,
+    "ast_hash": "182a48331dbc811da63539fbbf632acf",
+    "semantic_hash": ""
+  },
+  ".github/workflows/publicar.yml": {
+    "mtime": 1794508648.1061788,
+    "seen": 1795975634.074915,
+    "ast_hash": "ac8e741aeb57cd73da5463fcc7d412da",
+    "semantic_hash": ""
+  },
+  "data/metricas/2026-11-16.json": {
+    "mtime": 1795435450.9261067,
+    "seen": 1795975634.0749176,
+    "ast_hash": "99914b932bd37a50b983c5e7c90ae93b",
+    "semantic_hash": ""
+  },
+  "data/metricas/2026-11-23.json": {
+    "mtime": 1795490214.9374988,
+    "seen": 1795975634.0749195,
+    "ast_hash": "99914b932bd37a50b983c5e7c90ae93b",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-16_conecta_indicacao/post.json": {
+    "mtime": 1794611289.2774434,
+    "seen": 1795975634.0749214,
+    "ast_hash": "ccefbab03ea6b91b61f1f060d14fc407",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-16_conecta_indicacao/slides.json": {
+    "mtime": 1794614225.5590506,
+    "seen": 1795975634.0749228,
+    "ast_hash": "32ae6855e53b22558af36f8e3e4db73c",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-23_reel_pacientes_limite/cenas.json": {
+    "mtime": 1795435763.744093,
+    "seen": 1795975634.074924,
+    "ast_hash": "e39fc44349326cb2d7d2b5c6894021e3",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/slides.json": {
+    "mtime": 1795517337.518769,
+    "seen": 1795975634.0749254,
+    "ast_hash": "22c07cea9a011649d7534daaae30ca4c",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/slides.json": {
+    "mtime": 1795537013.8361776,
+    "seen": 1795975634.0749266,
+    "ast_hash": "4b2a1fca23921365704f6cf0213c4c8e",
+    "semantic_hash": ""
+  },
+  "fila/exemplo-conecta-carrossel/post.json": {
+    "mtime": 1794508666.16618,
+    "seen": 1795975634.074928,
+    "ast_hash": "8cdc992ae96926b5729be031e22d64c5",
+    "semantic_hash": ""
+  },
+  "fila/reel-guia/cenas.json": {
+    "mtime": 1794672032.8145056,
+    "seen": 1795975634.0749295,
+    "ast_hash": "ccd78d90a0de60d2aaaa041a73ac4a63",
+    "semantic_hash": ""
+  },
+  "grupos/config.json": {
+    "mtime": 1795955715.1322868,
+    "seen": 1795975634.0749311,
+    "ast_hash": "423a2c56a0ec29837e6802661d6a12d6",
+    "semantic_hash": ""
+  },
+  "ig.py": {
+    "mtime": 1794508617.118177,
+    "seen": 1795975634.074933,
+    "ast_hash": "0a71f062de80206e50033d5f44de89a5",
+    "semantic_hash": ""
+  },
+  "marca/reels/ConectaReel.tsx": {
+    "mtime": 1794672032.8119135,
+    "seen": 1795975634.074934,
+    "ast_hash": "4f5b6e94ab8402a451a763774db61e42",
+    "semantic_hash": ""
+  },
+  "marca/reels/falar_voz_clonada.py": {
+    "mtime": 1795435763.7519195,
+    "seen": 1795975634.0749352,
+    "ast_hash": "4b043c63ba8aec5a30dc1a9f9d1ab854",
+    "semantic_hash": ""
+  },
+  "marca/slides.py": {
+    "mtime": 1795517337.5207484,
+    "seen": 1795975634.0749366,
+    "ast_hash": "dc303295a36155782eb06833b0f43193",
+    "semantic_hash": ""
+  },
+  "marca/trilhas/trilha_calma.py": {
+    "mtime": 1794672168.5314083,
+    "seen": 1795975634.0749376,
+    "ast_hash": "d864612b64b5a692b81593813926dace",
+    "semantic_hash": ""
+  },
+  "metricas.py": {
+    "mtime": 1794508636.7021782,
+    "seen": 1795975634.0749393,
+    "ast_hash": "b778400851d2bc89f08d42919efc89dd",
+    "semantic_hash": ""
+  },
+  "publicar.py": {
+    "mtime": 1794611297.676087,
+    "seen": 1795975634.0749404,
+    "ast_hash": "a781524198e45089c349a10ca8dcd1a2",
+    "semantic_hash": ""
+  },
+  "renovar_token.py": {
+    "mtime": 1794508641.0581784,
+    "seen": 1795975634.0749416,
+    "ast_hash": "e21f923483b9bd2c3f9b2d1cac7fdb0e",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1794508666.1686423,
+    "seen": 1795975634.0749438,
+    "ast_hash": "21eb6ced323e44d86a9f89702a79b2ff",
+    "semantic_hash": ""
+  },
+  "data/metricas/resumo.md": {
+    "mtime": 1795490214.9374988,
+    "seen": 1795975634.074945,
+    "ast_hash": "a2cd3a4bb306ad2b877434b366fa06fc",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-23_reel_pacientes_limite/frases.txt": {
+    "mtime": 1795435763.7441242,
+    "seen": 1795975634.0749462,
+    "ast_hash": "560b6521c11ddf3e4f4a9751209008f7",
+    "semantic_hash": ""
+  },
+  "grupos/analise-diaria.md": {
+    "mtime": 1795711862.1314845,
+    "seen": 1795975634.0749474,
+    "ast_hash": "ae5e1977cc1c25b4dbc62f7580feacb6",
+    "semantic_hash": ""
+  },
+  "grupos/log.md": {
+    "mtime": 1795955715.1322868,
+    "seen": 1795975634.0749483,
+    "ast_hash": "00b28e1467bb8035d5e1227b93deec30",
+    "semantic_hash": ""
+  },
+  "marca/README.md": {
+    "mtime": 1794614244.7219796,
+    "seen": 1795975634.0749502,
+    "ast_hash": "e1990c8e643d38196c13b7d442c60a8c",
+    "semantic_hash": ""
+  },
+  "marca/logo-versoes.html": {
+    "mtime": 1794614244.7207415,
+    "seen": 1795975634.0749512,
+    "ast_hash": "692da6026cf2de1ab35151d94417cf59",
+    "semantic_hash": ""
+  },
+  "marca/reels/README.md": {
+    "mtime": 1794672032.8238595,
+    "seen": 1795975634.0749521,
+    "ast_hash": "7b88d5e7a27f3d8db3d115e73d0076c2",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-16_conecta_indicacao/1.png": {
+    "mtime": 1794614234.4077137,
+    "seen": 1795975634.0749536,
+    "ast_hash": "afc0ad75ec2231109b83bc8d57636967",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-16_conecta_indicacao/2.png": {
+    "mtime": 1794614234.757729,
+    "seen": 1795975634.074955,
+    "ast_hash": "c6261e2f9f17ae808994ad87e61d106f",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-16_conecta_indicacao/3.png": {
+    "mtime": 1794614235.123479,
+    "seen": 1795975634.074956,
+    "ast_hash": "9ecef0d8098875dd29f35680a70b0f55",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-16_conecta_indicacao/4.png": {
+    "mtime": 1794614235.4761755,
+    "seen": 1795975634.0749571,
+    "ast_hash": "68e701f1faf883f704ff6838793d49f4",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-16_conecta_indicacao/5.png": {
+    "mtime": 1794614235.827332,
+    "seen": 1795975634.0749583,
+    "ast_hash": "2f6e3a54cb2e4faddfeaff0667240168",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-16_conecta_indicacao/preview.png": {
+    "mtime": 1794614236.0200453,
+    "seen": 1795975634.074959,
+    "ast_hash": "d7c64d9aa176ddee1e34500d9a22c4b1",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24/capa.jpg": {
+    "mtime": 1795490214.9443188,
+    "seen": 1795975634.0749602,
+    "ast_hash": "2a46833331eec04685887e9ca7c058cb",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/1.jpg": {
+    "mtime": 1795519667.2897239,
+    "seen": 1795975634.0749612,
+    "ast_hash": "f6fcc81eac82ec6ee110a193c7358505",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/1.png": {
+    "mtime": 1795517341.3845277,
+    "seen": 1795975634.0749626,
+    "ast_hash": "611736861bd3da6b156b1c60e78ce9f6",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/2.jpg": {
+    "mtime": 1795519667.3857238,
+    "seen": 1795975634.0749643,
+    "ast_hash": "aa7999702957a79b94cf1060b0e6f5ed",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/2.png": {
+    "mtime": 1795517341.751923,
+    "seen": 1795975634.0749655,
+    "ast_hash": "230aa4a344ca3eb1232e05507e14605f",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/3.jpg": {
+    "mtime": 1795519667.473724,
+    "seen": 1795975634.0749664,
+    "ast_hash": "a8fb060c3b0f02377b463db7f7e94c80",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/3.png": {
+    "mtime": 1795517342.1152363,
+    "seen": 1795975634.0749676,
+    "ast_hash": "c370d426bf24984ca2b5fab66b6ce637",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/4.jpg": {
+    "mtime": 1795519667.7703955,
+    "seen": 1795975634.0749688,
+    "ast_hash": "c80ceca5d1aad26d8c7676391d18613c",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/4.png": {
+    "mtime": 1795517342.4917412,
+    "seen": 1795975634.0749698,
+    "ast_hash": "782ce4283e48984a463996896fc2ebed",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/5.jpg": {
+    "mtime": 1795519667.853724,
+    "seen": 1795975634.074973,
+    "ast_hash": "6b8f77a88b72309a086d01bb35684c96",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/5.png": {
+    "mtime": 1795517342.8713381,
+    "seen": 1795975634.0749745,
+    "ast_hash": "1b1e2e0a21414931ccf74b191a04f397",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/6.jpg": {
+    "mtime": 1795519667.9377239,
+    "seen": 1795975634.0749755,
+    "ast_hash": "908cdd56fa9f89222dc70938b85f6733",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/6.png": {
+    "mtime": 1795517343.2462382,
+    "seen": 1795975634.0749764,
+    "ast_hash": "d85e433cc877bc04238bd09f6a594c75",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/7.jpg": {
+    "mtime": 1795519668.0497239,
+    "seen": 1795975634.0749776,
+    "ast_hash": "1f85e93c37ef5a8b23fbfc78e3aa331e",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/7.png": {
+    "mtime": 1795517343.6286244,
+    "seen": 1795975634.0749786,
+    "ast_hash": "8f34d2cbefdbd2309e5732d7752e5889",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_carrossel_mitos/preview.png": {
+    "mtime": 1795517344.0451896,
+    "seen": 1795975634.0749798,
+    "ast_hash": "d81c6cad45b389c9e6d5a568786fde4c",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_stories/1.jpg": {
+    "mtime": 1795532079.8227553,
+    "seen": 1795975634.074981,
+    "ast_hash": "ed57a04b44ec9706e87a5255ab586aec",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_stories/2.jpg": {
+    "mtime": 1795532080.1913729,
+    "seen": 1795975634.074982,
+    "ast_hash": "4ee75d7705d61ad62855b2ba0517ef94",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_stories/3.jpg": {
+    "mtime": 1795532080.5782495,
+    "seen": 1795975634.0749831,
+    "ast_hash": "d041e35c7f71d84867e0fe7c71895d6b",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24_stories/preview.jpg": {
+    "mtime": 1795532074.0812745,
+    "seen": 1795975634.0749846,
+    "ast_hash": "e5eb66a792102bcafd2fa69952a74d05",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/1.jpg": {
+    "mtime": 1795537019.256178,
+    "seen": 1795975634.0749855,
+    "ast_hash": "571c88f2f99ada1aa0beb520a85361f9",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/1.png": {
+    "mtime": 1795537016.8411179,
+    "seen": 1795975634.0749865,
+    "ast_hash": "dfaf806b64fba4e28c6391090d9cb632",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/2.jpg": {
+    "mtime": 1795537019.3521779,
+    "seen": 1795975634.074988,
+    "ast_hash": "a5ff01444125be873bbc541cbd8434fc",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/2.png": {
+    "mtime": 1795537017.1989214,
+    "seen": 1795975634.074989,
+    "ast_hash": "b04c019d9727ce8fd512d57350962e0a",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/3.jpg": {
+    "mtime": 1795537019.428178,
+    "seen": 1795975634.07499,
+    "ast_hash": "6c1773b4e4e8cdf686ec8dd09109fb54",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/3.png": {
+    "mtime": 1795537017.5595906,
+    "seen": 1795975634.074991,
+    "ast_hash": "79f40d79c8b2a75a9f067695bcf6ff8c",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/4.jpg": {
+    "mtime": 1795537019.528178,
+    "seen": 1795975634.0749927,
+    "ast_hash": "3e0cb4ab8c91645137d478cbc6603aed",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/4.png": {
+    "mtime": 1795537017.9254565,
+    "seen": 1795975634.0749934,
+    "ast_hash": "7f4905b89af2737a9d8a3dd5e380d546",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/5.jpg": {
+    "mtime": 1795537019.628178,
+    "seen": 1795975634.0749943,
+    "ast_hash": "9b90f6861adc59a7b9618b66a7052531",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/5.png": {
+    "mtime": 1795537018.2827547,
+    "seen": 1795975634.0749955,
+    "ast_hash": "829154492a163eb1041828da75f24b86",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/6.jpg": {
+    "mtime": 1795537019.724178,
+    "seen": 1795975634.0749965,
+    "ast_hash": "3efaf92e2de14d073d8a1130f1f8e553",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/6.png": {
+    "mtime": 1795537018.6445208,
+    "seen": 1795975634.0749974,
+    "ast_hash": "b5cd41b69200960f28b49cbba0a52aa3",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/7.jpg": {
+    "mtime": 1795537019.840178,
+    "seen": 1795975634.0749986,
+    "ast_hash": "1cbaa795beddb5db07214bc3384cb76c",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/7.png": {
+    "mtime": 1795537018.9983637,
+    "seen": 1795975634.0749998,
+    "ast_hash": "1af7e90ccf2f67d610e2e3544fac6d9c",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_carrossel_agenda/preview.jpg": {
+    "mtime": 1795537020.016178,
+    "seen": 1795975634.0750012,
+    "ast_hash": "b483c08578b9ac80ee4f2ad8d8b2dfa0",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_stories/1.jpg": {
+    "mtime": 1795537030.973476,
+    "seen": 1795975634.0750024,
+    "ast_hash": "2ade761ef0d0bb8fa94f9379ba8a8eeb",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_stories/2.jpg": {
+    "mtime": 1795537031.3429635,
+    "seen": 1795975634.0750036,
+    "ast_hash": "cfc3f065188dbb732190abada170bd11",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_stories/3.jpg": {
+    "mtime": 1795537031.706757,
+    "seen": 1795975634.0750048,
+    "ast_hash": "2d05a113612ed0dfef2a6b2938c010db",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-25_stories/preview.jpg": {
+    "mtime": 1795537031.9238083,
+    "seen": 1795975634.0750062,
+    "ast_hash": "ee960068ed9a0da492964d9543a4d58a",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-23_reel_pacientes_limite/reel.mp4": {
+    "mtime": 1795435763.7470076,
+    "seen": 1795975634.0750072,
+    "ast_hash": "f458aee5905382ae177157ade1092b46",
+    "semantic_hash": ""
+  },
+  "fila/2026-11-24/reel-ponte.mp4": {
+    "mtime": 1795490214.9694989,
+    "seen": 1795975634.0750082,
+    "ast_hash": "7eee45606fb70dc83132a14d8ab748f6",
+    "semantic_hash": ""
+  },
+  "fila/reel-guia/reel.mp4": {
+    "mtime": 1794672168.5438323,
+    "seen": 1795975634.0750098,
+    "ast_hash": "4598b3be9c27b359a37b4dab9828bb73",
+    "semantic_hash": ""
+  },
+  "marca/trilhas/trilha_calma.wav": {
+    "mtime": 1794672168.539549,
+    "seen": 1795975634.0750113,
+    "ast_hash": "f6d6393ab45582f223174c1aff4c2040",
+    "semantic_hash": ""
+  }
+}
