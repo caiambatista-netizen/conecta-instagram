@@ -723,6 +723,10 @@
     {
       "data": "2026-11-29",
       "texto": "Posts manuais do Caiam (ex.: 28/11 em Vagas para Psicólogos Brasil e Fonoaudiologia 24036518751) não entram no log: sempre conferir /groups/<id>/my_posted_content antes de postar. Posts que somem (Psicopedagogia 26/11, PSICOLOGIA ψ) = possível remoção: usar esses grupos por último. Pacientes: testado CTA 'me chama no privado que eu te ajudo a encontrar' + abertura com pergunta de identificação (PAC-pergunta-cta-privado-v1, Autismo não se cura 29/11 17:45); medir no Messenger."
+    },
+    {
+      "data": "2026-11-29",
+      "texto": "Muitos grupos de profissionais estão com posts da Conecta parados em 'aguardando aprovação' desde 16–26/11 (PNPE, NEUROPSICOLOGIA.pi, Mural do psicólogo, Psicanálise Online, Vagas Psicologia Social, Neuropsicopedagogos a favor): faltam grupos que publicam direto; priorizar entradas em grupos de vagas/profissionais. Pacientes: testado link no texto sem palavra-chave (PAC-link-v1, AUTISTA, TEA, TDAH e NEURODIVERGENTES 29/11 19:45)."
     }
   ],
   "grupos_publica_direto": {
@@ -760,6 +764,7 @@
     "Autismo em palavras 123 (34,7 mil) /groups/1669590680068730/": "pac",
     "GRUPO TERAPIA COGNITIVO-COMPORTAMENTAL . TCC /groups/312814832126082/": "prof",
     "TOD Transtorno Desafiante Opositor e TDAH /groups/817209768967772/": "pac",
-    "Reflexão sobre autismo /groups/289815205873451/": "pac"
+    "Reflexão sobre autismo /groups/289815205873451/": "pac",
+    "PSICÓLOGOS DA BAHIA /groups/psicologiadabahia/": "prof"
   }
 }
