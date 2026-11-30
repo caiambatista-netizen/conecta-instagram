@@ -336,6 +336,13 @@
       "nome": "PSICOPEDAGOGIA (grupo do post manual 29/11)",
       "categoria": "psicopedagogos",
       "obs": "post manual 29/11 09:19 = 140 visualizações, 0 coment.; link a confirmar (pode ser o de 10,9 mil /groups/189679194459733/)"
+    },
+    {
+      "nome": "PSICANÁLISE FREUD EXPLICA",
+      "categoria": "psicanalistas e psicólogos",
+      "link": "https://www.facebook.com/groups/265513023602012/",
+      "entrou": "2026-11-30",
+      "obs": "39,6 mil, 16 posts/dia, regras só pedem respeito; 1º post pendente"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -531,6 +538,11 @@
       "link": "https://www.facebook.com/groups/1053507418982918/",
       "entrou": "2026-11-29",
       "obs": "6 mil, ~25 posts/dia, sem regras contra divulgação"
+    },
+    {
+      "nome": "TDAH - Deficit de Atenção & Hiperatividade - Dicas de uma Mae",
+      "link": "https://www.facebook.com/groups/630755013667418/",
+      "obs": "160,3 mil, 18 posts/dia, privado, sem regras; 1º post 30/11 ficou pendente"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -824,6 +836,10 @@
     {
       "data": "2026-11-30",
       "texto": "Rodada 15:43: busca de pedidos de indicação funciona melhor em /groups/search/group_posts/?q=...&filters=(recent_posts base64): lista posts recentes de todos os grupos da página com data. Pool de profissionais segue esgotado; abrapsi (7,6 mil) aceitou a página na hora mas o post ficou pendente. Testado PAC-dica-v1 (dica útil, sem pedir comentário)."
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Rodada 17:43: os 4 posts caíram em pendente, inclusive Reflexão sobre autismo e TOD, que publicavam direto em 26/11 (o de 15:47 ainda publicou direto). Possível moderação/limite na página após ~12 posts no dia: se a próxima rodada repetir, reduzir o ritmo. Grupo novo de profissionais pode abrir 'Análise de participação' com aceite de regras ao postar. Achado: a página já é membro de 'TDAH - Dicas de uma Mae' (160 mil)."
     }
   ],
   "grupos_publica_direto": {
