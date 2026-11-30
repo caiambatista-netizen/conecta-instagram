@@ -820,6 +820,10 @@
     {
       "data": "2026-11-30",
       "texto": "Rodada 13:43: além de my_pending_content, conferir /groups/<id>/my_removed_content (PSICOLOGIA ψ tinha 2 posts removidos → pausado). Pool de profissionais segue esgotado: 9 grupos com post pendente e 3 com entrada da página ainda em análise; post 2 ficou pendente. Próxima entrada deve ser em grupo de profissionais grande e ativo que publica direto. No composer, depois de Postar, esperar ~10 s o diálogo esvaziar antes de navegar: um post pareceu falhar e, ao repetir, saiu duplicado (pendente 2x). Pacientes: testados PAC-link-v3 e PAC-pergunta-final-v3/v4."
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Rodada 15:43: busca de pedidos de indicação funciona melhor em /groups/search/group_posts/?q=...&filters=(recent_posts base64): lista posts recentes de todos os grupos da página com data. Pool de profissionais segue esgotado; abrapsi (7,6 mil) aceitou a página na hora mas o post ficou pendente. Testado PAC-dica-v1 (dica útil, sem pedir comentário)."
     }
   ],
   "grupos_publica_direto": {
