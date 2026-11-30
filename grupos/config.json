@@ -19,7 +19,8 @@
       "link": "https://www.facebook.com/groups/1828727610733931/",
       "prioridade": true,
       "comentarios_por_post_21a24": 27.0,
-      "comentarios_por_post_26a28": 17.0
+      "comentarios_por_post_26a28": 17.0,
+      "comentarios_por_post_26a29": 25.5
     },
     {
       "nome": "Psicopedagogia e psicologia na Educação PNPE",
@@ -35,7 +36,8 @@
     },
     {
       "nome": "Fonoaudiologia Brasil",
-      "categoria": "fonoaudiólogos"
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/fonoaudiologiafmu2015/"
     },
     {
       "nome": "Fonoaudiologia",
@@ -60,7 +62,8 @@
       "prioridade": true,
       "comentarios_por_post_21a24": 22.2,
       "link": "https://www.facebook.com/groups/1090015912535279/",
-      "comentarios_por_post_26a28": 97.0
+      "comentarios_por_post_26a28": 97.0,
+      "comentarios_por_post_26a29": 99.0
     },
     {
       "nome": "Vagas para Psicologo SP",
@@ -110,7 +113,8 @@
       "categoria": "psicopedagogos",
       "link": "https://www.facebook.com/groups/244318332309163/",
       "prioridade": true,
-      "comentarios_por_post_26a28": 15.0
+      "comentarios_por_post_26a28": 15.0,
+      "comentarios_por_post_26a29": 17.0
     },
     {
       "nome": "Monte sua clínica - Psicólogo online",
@@ -137,7 +141,8 @@
       "nome": "Vagas Psicologia, Fonoaudiologia, T.O., Psicopedagogia e Fisioterapia.",
       "categoria": "profissionais (vários)",
       "prioridade": true,
-      "comentarios_por_post_21a24": 17.9
+      "comentarios_por_post_21a24": 17.9,
+      "comentarios_por_post_26a29": 5.5
     },
     {
       "nome": "Neuropsicologia",
@@ -198,7 +203,8 @@
     {
       "nome": "Psicopedagogia Clínica - Terapia para dificuldades de aprendizagem",
       "categoria": "psicopedagogos",
-      "link": "https://www.facebook.com/groups/2350064468431304/"
+      "link": "https://www.facebook.com/groups/2350064468431304/",
+      "comentarios_por_post_26a29": 7.0
     },
     {
       "nome": "Indicação de Psicólogos Brasileiros",
@@ -283,14 +289,53 @@
       "link": "https://www.facebook.com/groups/neuropsicologia.pi/",
       "prioridade": true,
       "comentarios_por_post_26a28": 47.0,
-      "obs": "entrou 25/11; 'Vagas pra neuropsicólogos...' 26/11 = 47 coment."
+      "obs": "entrou 25/11; 'Vagas pra neuropsicólogos...' 26/11 = 47 coment.",
+      "comentarios_por_post_26a29": 47.0
     },
     {
       "nome": "Psicopedagogia Brasil",
       "categoria": "psicopedagogos",
       "prioridade": true,
       "comentarios_por_post_26a28": 10.0,
-      "obs": "link a confirmar; post VAGA 28/11 = 10 coment. em <24h"
+      "obs": "link a confirmar; VAGA 28/11 21:57 = 12 coment., 394 visualizações",
+      "comentarios_por_post_26a29": 12.0
+    },
+    {
+      "nome": "PSICÓLOGOS DA BAHIA",
+      "categoria": "psicólogos",
+      "link": "https://www.facebook.com/groups/psicologiadabahia/",
+      "entrou": "2026-11-29",
+      "obs": "2,2 mil, 16 posts/mês, sem regras; publica direto (29/11)"
+    },
+    {
+      "nome": "FONOAUDIÓLOGOS, COM ORGULHO!",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/450354805014936/",
+      "obs": "2 mil, 112 posts/mês; publica direto. 29/11 recebeu 2 posts (15:31 manual = 4 coment.; 22:14 agente) — descansar até 02/12"
+    },
+    {
+      "nome": "Empregos e Trabalhos para Fonoaudiólogos",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/391118561041018/",
+      "entrou": "2026-11-29",
+      "obs": "13 mil, grupo de vagas; pedido de 26/11 aprovado (conferido 29/11 22h)"
+    },
+    {
+      "nome": "OPORTUNIDADES EM FONOAUDIOLOGIA - ESTADO DE SÃO PAULO",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/1764489780432829/",
+      "entrou": "2026-11-29",
+      "obs": "14,5 mil, grupo de vagas; pedido de 26/11 aprovado (conferido 29/11 22h); ler regras antes (pode exigir vaga com endereço, como o do RJ)"
+    },
+    {
+      "nome": "Educação Especial e Inclusiva",
+      "categoria": "pedagogos/educação especial",
+      "obs": "post manual 29/11 09:27 = 360 visualizações, 0 coment.; link a confirmar"
+    },
+    {
+      "nome": "PSICOPEDAGOGIA (grupo do post manual 29/11)",
+      "categoria": "psicopedagogos",
+      "obs": "post manual 29/11 09:19 = 140 visualizações, 0 coment.; link a confirmar (pode ser o de 10,9 mil /groups/189679194459733/)"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -672,35 +717,52 @@
       "motivo": "≥2 posts aprovados (26–28/11) e 0 comentários",
       "desde": "2026-11-29",
       "obs": "nome em CAIXA ALTA no Facebook; não confundir com 'Terapeutas Ocupacionais' (prioridade). 2 posts em 26/11 com 13 min de diferença"
+    },
+    {
+      "nome": "Autismo e outras deficiências",
+      "motivo": "3 posts publicados em 27/11 (21:19–22:42, mistura pacientes+profissionais) e 0 comentários; só 1–3 visualizações",
+      "desde": "2026-11-29"
+    },
+    {
+      "nome": "Serviços Psicológicos",
+      "motivo": "2 posts publicados em 26/11 e 0 comentários (2–4 visualizações)",
+      "desde": "2026-11-29"
     }
   ],
   "textos_campeoes": {
-    "atualizado": "2026-11-29",
-    "obs": "Imitar o formato/ritmo; nunca copiar idêntico. Janela 26–28/11.",
+    "atualizado": "2026-11-29 22h",
+    "obs": "Imitar o formato/ritmo; nunca copiar idêntico. Janela 26–29/11 (posts de 29/11 ainda frescos).",
     "profissionais": [
       {
         "grupo": "Vagas para Psicólogos Brasil",
-        "comentarios": 97,
-        "visualizacoes": 2242,
+        "comentarios": 99,
+        "visualizacoes": 2390,
         "data": "2026-11-28",
         "inicio": "VAGA: psicólogos(as) que atendem online 💚 A Conecta Terapias está ampliando sua rede de profissionais para aproximar pessoas que procuram atendimento psicológico online de psicólogos compatíveis. Temos recebido procura de pessoas que querem começar terapia, mas muitas ainda não sabem por onde iniciar."
       },
       {
         "grupo": "NEUROPSICOLOGIA (neuropsicologia.pi)",
         "comentarios": 47,
-        "visualizacoes": 1619,
+        "visualizacoes": 1650,
         "data": "2026-11-26",
         "inicio": "Vagas pra neuropsicólogos e psicólogos que fazem avaliação neuropsicológica. A procura por avaliação (TDAH, TEA, dificuldades de aprendizagem, adultos e crianças) está alta, e muita família não sabe onde encontrar quem faça. Na Conecta Terapias, você recebe os encaminhamentos compatíveis com sua área, e decide se aceita.",
         "alerta": "o post original dizia 'área e região, online ou presencial' — proibido (Conecta é 100% online). Não repetir esse trecho."
       }
     ],
+    "destaque_29_11": {
+      "grupo": "Neuropsicopedagogia",
+      "comentarios": 34,
+      "visualizacoes": 1007,
+      "horas": "~8h no ar",
+      "inicio": "VAGA: neuropsicopedagogos que atendem online 💚 Nas últimas semanas, avaliação e intervenção neuropsicopedagógica viraram um dos pedidos que mais chegam na Conecta Terapias. São famílias de crianças com dificuldade de aprendizagem, TDAH e TEA procurando alguém preparado, e queremos mais profissionais para encaminhar."
+    },
     "pacientes": [
       {
         "grupo": "TOD Transtorno Desafiante Opositor e TDAH",
         "comentarios": 0,
         "visualizacoes": 401,
         "data": "2026-11-26",
-        "obs": "0 comentários em todos os posts de pacientes; escolhido pelo alcance",
+        "obs": "0 comentários em todos os posts de pacientes 26–29/11; escolhido pelo alcance",
         "inicio": "Quem convive com TDAH ou TOD em casa sabe: o mais cansativo nem sempre é o comportamento, é não saber por onde começar a procurar ajuda. 💚 Psicólogo, neuropsicopedagogo, terapeuta ocupacional? Muitas famílias passam meses nessa dúvida, indo de indicação em indicação."
       }
     ]
@@ -737,6 +799,10 @@
     {
       "data": "2026-11-29",
       "texto": "A lista facebook.com/groups/joins/ (395 grupos da página) revela grupos de profissionais já membros fora do log (ex.: FONOAUDIÓLOGOS, COM ORGULHO! publicou direto). Pacientes: testado pergunta final sobre a situação do filho + 'eu te ajudo a encontrar' (PAC-pergunta-final-v1, Explicando o autismo 29/11 21:47)."
+    },
+    {
+      "data": "2026-11-29",
+      "texto": "Análise 22h (26–29/11): VAGA segue imbatível. Hoje: Neuropsicopedagogia 34 coment. em ~8h (VAGA + 'um dos pedidos que mais chegam' + público concreto TDAH/TEA), Psicopedagogia Clínica 7. Posts manuais do Caiam fora do VAGA (OPORTUNIDADE em grupo de clínicas 1 coment.; VAGA genérico em Educação Especial 0 com 360 visualizações) rendem pouco. Grupo pequeno novo (PSICÓLOGOS DA BAHIA 11 visualizações) não substitui os campeões: quando um campeão já descansou 3 dias, ele vem primeiro. Pacientes: 3 CTAs novos (pergunta+privado, link no texto, pergunta final) = 0 coment. até agora; reavaliar em 48h pelo Messenger. Biblioteca: end_date é exclusivo (usar end_date=amanhã) e a tabela só carrega rolando o próprio elemento table (table.scrollTop)."
     }
   ],
   "grupos_publica_direto": {
