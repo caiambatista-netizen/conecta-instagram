@@ -148,9 +148,10 @@
     {
       "nome": "Neuropsicologia",
       "categoria": "neuropsicólogos",
-      "obs": "grupo diferente do 'NEUROPSICOLOGIA' (caixa alta); link a confirmar",
+      "obs": "post de 20/11 ainda pendente (30/11)",
       "prioridade": true,
-      "comentarios_por_post_21a24": 19.0
+      "comentarios_por_post_21a24": 19.0,
+      "link": "https://www.facebook.com/groups/390022301059134/"
     },
     {
       "nome": "Fonoaudiologia (7,2 mil)",
@@ -356,6 +357,13 @@
       "categoria": "psicólogos",
       "link": "https://www.facebook.com/groups/749524085088434/",
       "entrou": "2026-11-30"
+    },
+    {
+      "nome": "Empregos e Trabalhos para Fonoaudiólogos - RJ",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/1287591057939186/",
+      "entrou": "2026-11-30",
+      "obs": "2,6 mil, 16 posts/mês, sem regras; grupo de vagas"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -561,6 +569,12 @@
       "nome": "TEA, TOD, TDAH, Cotia e região",
       "link": "https://www.facebook.com/groups/975778897051455/",
       "entrou": "2026-11-30"
+    },
+    {
+      "nome": "mães de autista",
+      "link": "https://www.facebook.com/groups/647866596485682/",
+      "entrou": "2026-11-30",
+      "obs": "3,9 mil, ~10 posts/dia, sem regras; publica direto"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -862,6 +876,10 @@
     {
       "data": "2026-11-30",
       "texto": "Com o pool de profissionais esgotado pela regra de 3 dias, os grupos com 'prioridade' (2 dias) salvaram a rodada: Vagas para Psicólogos Brasil e Vagas Psico/Fono/T.O. (/groups/493613580318913/) publicaram direto às 18:45 e 19:09. Achar link de grupo sem URL no config: /groups/joins/ + filtro por nome."
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Rodada 19:43: grupos pequenos recém-aprovados sem regras (Jovens Psicólog@s de Curitiba, mães de autista 3,9 mil) publicaram direto no 1º post; Psicologia Curitiba caiu em pendente. Grupo cuja entrada da página ainda está 'em análise' sempre segura o post: conferir my_pending_content antes. Botão Participar/Postar fora da viewport: clicar via JS no div[role=button] visível."
     }
   ],
   "grupos_publica_direto": {
@@ -904,6 +922,8 @@
     "FONOAUDIÓLOGOS, COM ORGULHO! /groups/450354805014936/": "prof",
     "Autismo em mulheres adultas /groups/755193022998502/": "pac",
     "Psicologia e RH /groups/241068462955439/": "prof",
-    "Amigos do autismo infantil /groups/1053507418982918/": "pac"
+    "Amigos do autismo infantil /groups/1053507418982918/": "pac",
+    "Jovens Psicólog@s de Curitiba /groups/749524085088434/": "prof",
+    "mães de autista /groups/647866596485682/": "pac"
   }
 }
