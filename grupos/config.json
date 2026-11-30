@@ -480,6 +480,12 @@
       "link": "https://www.facebook.com/groups/751316024484509/",
       "entrou": "2026-11-29",
       "obs": "2 mil, ~250 posts/mês, regras só pedem respeito; sem proibição de divulgação"
+    },
+    {
+      "nome": "Amigos do autismo infantil",
+      "link": "https://www.facebook.com/groups/1053507418982918/",
+      "entrou": "2026-11-29",
+      "obs": "6 mil, ~25 posts/dia, sem regras contra divulgação"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -727,6 +733,10 @@
     {
       "data": "2026-11-29",
       "texto": "Muitos grupos de profissionais estão com posts da Conecta parados em 'aguardando aprovação' desde 16–26/11 (PNPE, NEUROPSICOLOGIA.pi, Mural do psicólogo, Psicanálise Online, Vagas Psicologia Social, Neuropsicopedagogos a favor): faltam grupos que publicam direto; priorizar entradas em grupos de vagas/profissionais. Pacientes: testado link no texto sem palavra-chave (PAC-link-v1, AUTISTA, TEA, TDAH e NEURODIVERGENTES 29/11 19:45)."
+    },
+    {
+      "data": "2026-11-29",
+      "texto": "A lista facebook.com/groups/joins/ (395 grupos da página) revela grupos de profissionais já membros fora do log (ex.: FONOAUDIÓLOGOS, COM ORGULHO! publicou direto). Pacientes: testado pergunta final sobre a situação do filho + 'eu te ajudo a encontrar' (PAC-pergunta-final-v1, Explicando o autismo 29/11 21:47)."
     }
   ],
   "grupos_publica_direto": {
@@ -765,6 +775,7 @@
     "GRUPO TERAPIA COGNITIVO-COMPORTAMENTAL . TCC /groups/312814832126082/": "prof",
     "TOD Transtorno Desafiante Opositor e TDAH /groups/817209768967772/": "pac",
     "Reflexão sobre autismo /groups/289815205873451/": "pac",
-    "PSICÓLOGOS DA BAHIA /groups/psicologiadabahia/": "prof"
+    "PSICÓLOGOS DA BAHIA /groups/psicologiadabahia/": "prof",
+    "FONOAUDIÓLOGOS, COM ORGULHO! /groups/450354805014936/": "prof"
   }
 }
