@@ -364,6 +364,12 @@
       "link": "https://www.facebook.com/groups/1287591057939186/",
       "entrou": "2026-11-30",
       "obs": "2,6 mil, 16 posts/mês, sem regras; grupo de vagas"
+    },
+    {
+      "nome": "Psicologia Curitiba e Região (Procura e Divulgação)",
+      "categoria": "psicólogos",
+      "link": "https://www.facebook.com/groups/393799337471886/",
+      "entrada": "2026-11-30"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -575,6 +581,11 @@
       "link": "https://www.facebook.com/groups/647866596485682/",
       "entrou": "2026-11-30",
       "obs": "3,9 mil, ~10 posts/dia, sem regras; publica direto"
+    },
+    {
+      "nome": "Autismo (3,4 mil)",
+      "link": "https://www.facebook.com/groups/401725778579335/",
+      "entrada": "2026-11-30"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -880,6 +891,10 @@
     {
       "data": "2026-11-30",
       "texto": "Rodada 19:43: grupos pequenos recém-aprovados sem regras (Jovens Psicólog@s de Curitiba, mães de autista 3,9 mil) publicaram direto no 1º post; Psicologia Curitiba caiu em pendente. Grupo cuja entrada da página ainda está 'em análise' sempre segura o post: conferir my_pending_content antes. Botão Participar/Postar fora da viewport: clicar via JS no div[role=button] visível."
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "20:43: pool de profissionais esgotado à noite: todos os grupos que publicam direto estão em descanso e os demais têm post pendente; posts em grupos recém-entrados caíram em pendente (Fono RJ empregos, Psicologia Curitiba Procura e Divulgação). Priorizar entradas de manhã para os posts da noite terem grupo livre."
     }
   ],
   "grupos_publica_direto": {
