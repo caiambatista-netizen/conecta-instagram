@@ -461,6 +461,13 @@
       "link": "https://www.facebook.com/groups/1760964383935471/",
       "entrou": "2026-12-01",
       "obs": "6,9 mil, 19 posts/mês, regras sem proibição; 1º post 01/12 pendente"
+    },
+    {
+      "nome": "AS PSICOLOGIAS Ψ",
+      "url": "https://www.facebook.com/groups/AsPsicologias/",
+      "publico": "profissionais",
+      "entrada": "2026-12-01",
+      "obs": "1,9 mil, aceita divulgação de atendimentos; publicou direto no 1º post"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -1102,6 +1109,7 @@
     "** PSICOPEDAGOGIA ** /groups/508758759165906/": "prof",
     "Fonoaudiologia , Saúde & Educação /groups/1470604776580226/": "prof",
     "Associação Profissional dos Fonoaudiólogos do DF /groups/252293401521281/": "prof",
-    "mães atípicas unidas somos mais fortes /groups/2217292802034733/": "pac"
+    "mães atípicas unidas somos mais fortes /groups/2217292802034733/": "pac",
+    "AS PSICOLOGIAS Ψ /groups/AsPsicologias/": "prof"
   }
 }
