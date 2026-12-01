@@ -680,6 +680,18 @@
       "link": "https://www.facebook.com/groups/2107165116243674/",
       "entrou": "2026-12-01",
       "obs": "2,6 mil, 385 posts/mês, regra só privacidade"
+    },
+    {
+      "nome": "mães atípicas unidas somos mais fortes (2,2 mil)",
+      "link": "https://www.facebook.com/groups/2217292802034733/",
+      "entrou": "2026-12-01",
+      "obs": "~430 posts/mês, sem regras"
+    },
+    {
+      "nome": "mães atípicas (2 mil, admin Regislene)",
+      "link": "https://www.facebook.com/groups/1287801343149898/",
+      "entrou": "2026-12-01",
+      "obs": "~430 posts/mês, sem regras"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -1058,6 +1070,7 @@
     "Fonoaudiologia Home Care /groups/149069241905938/": "prof",
     "grupo mães de crianças autistas /groups/599650020995159/": "pac",
     "Eu Terapeuta Ocupacional /groups/1198753804944545/": "prof",
-    "Autismo (3,4 mil) /groups/401725778579335/": "pac"
+    "Autismo (3,4 mil) /groups/401725778579335/": "pac",
+    "** PSICOPEDAGOGIA ** /groups/508758759165906/": "prof"
   }
 }
