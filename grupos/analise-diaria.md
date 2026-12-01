@@ -1,25 +1,24 @@
-# Análise diária — 29/11/2026 (22h)
+# Análise diária — 30/11/2026 (22h)
 
-Fonte: Biblioteca de Conteúdo, 26/11 a 29/11 (~70 linhas lidas; números de 26/11 vêm da leitura das 15h). Os posts de hoje têm de 0 a 14h no ar, então os números de hoje ainda vão subir. "Pendente" = aguardando aprovação (Oportunidades Fono RJ, T.O. Santa Catarina).
+Fonte: Biblioteca de Conteúdo, 27/11 a 30/11 (75 linhas lidas). Os posts de hoje têm de 0 a 12h no ar, então os números de hoje ainda vão subir. "Pendente" = aguardando aprovação (não é grupo morto).
 
-| Dia | Público | Posts | Visualizações | Comentários | Coment./post |
-|---|---|---|---|---|---|
-| 29/11 | prof. | 12 | 2.138 | 46 | 3,8 |
-| 29/11 | pac. | 5 | 35 | 0 | 0 |
-| 28/11 | prof. | 15 | 3.636 | 115 | 7,7 |
-| 28/11 | pac. | 5 | 78 | 0 | 0 |
-| 27/11 | prof. + pac. | 9 | 1.434 | 24 | 2,7 |
-| 26/11 | prof. + pac. | 24 | 5.392 | 100 | 4,2 |
+| Dia | Público | Posts | Pendentes | Visualizações | Comentários | Coment./post |
+|---|---|---|---|---|---|---|
+| 30/11 | prof. | 15 | 7 | 2.046 | 70 | 4,7 |
+| 30/11 | pac. | 13 | 0 | 83 | 0 | 0 |
+| 29/11 | prof. | 12 | 2 | 3.588 | 77 | 6,4 |
+| 29/11 | pac. | 5 | 0 | 59 | 0 | 0 |
+| 28/11 | prof. | 15 | 0 | 4.237 | 135 | 9,0 |
+| 28/11 | pac. | 5 | 1 | 82 | 0 | 0 |
+| 27/11 | prof. + pac. | 9 | 1 | 1.648 | 27 | 3,0 |
 
-**Top grupos (26–29/11):** Vagas para Psicólogos Brasil 99 (1 post) · Neuropsicopedagogia 51 (2 posts; 34 hoje) · NEUROPSICOLOGIA (neuropsicologia.pi) 47 · Psicopedagogos 17 · Psicopedagogia Brasil 12.
+**Top grupos (27–30/11):** Vagas para Psicólogos Brasil 147 (2 posts; 32 hoje em ~3,5h) · Neuropsicopedagogia 44 (1 post) · Vagas Psicologia, Fono, T.O., Psicopedagogia e Fisio 27 (2 posts; 18 hoje) · Psicopedagogos 18 · Psicopedagogia Clínica 18 · Psicopedagogia Brasil 12 · Psicologia e RH 10 (1º post, grupo novo) · T.O. Saúde Funcional 10.
 
-**Melhor texto de hoje:** "VAGA: neuropsicopedagogos que atendem online 💚 Nas últimas semanas, avaliação e intervenção neuropsicopedagógica viraram um dos pedidos que mais chegam…", em Neuropsicopedagogia (14:45): 34 comentários e 1.007 visualizações.
+**Melhor texto de hoje:** "VAGA: psicólogos(as) que atendem online 💚 Um pedido tem chegado quase todo dia na Conecta Terapias: pais de adolescentes que travaram por ansiedade…", em Vagas para Psicólogos Brasil (18:45): 32 comentários e 673 visualizações.
 
-**Config:** "Autismo e outras deficiências" e "Serviços Psicológicos" pausados. Entraram na lista: PSICÓLOGOS DA BAHIA, FONOAUDIÓLOGOS, COM ORGULHO!, e dois grupos de vagas de fono que aprovaram a entrada: Empregos e Trabalhos para Fonoaudiólogos (13 mil) e OPORTUNIDADES EM FONOAUDIOLOGIA - SP (14,5 mil). textos_campeoes atualizado.
+**Config:** "Psicologia e RH" (24,7 mil) entrou na lista com prioridade; "Psicopedagogia Clínica" virou prioridade (18/post). "Análise do comportamento_Dicas e oportunidades" e "Associação brasileira de Psicologia clínica" entraram na lista (posts pendentes). "Terapeutas ocupacionais" (2 posts em 28/11, 0 comentários) pausado. textos_campeoes atualizado.
 
 ## 3 aprendizados
-1. **VAGA com uma demanda concreta continua sendo o formato que funciona.** "Um dos pedidos que mais chegam" + TDAH/TEA/aprendizagem rendeu 34 comentários em ~8h. Os textos fora do VAGA hoje (OPORTUNIDADE, VAGA genérico em Educação Especial) tiveram 0–1 comentário, mesmo com 124–360 visualizações.
-2. **Campeão descansado vale mais que grupo novo.** PSICÓLOGOS DA BAHIA (11 visualizações) e Fonoaudiologia Brasil (85, 0 comentários) não chegam perto de Neuropsicopedagogia e Vagas para Psicólogos Brasil. Amanhã a ordem é: campeões com 3+ dias de descanso, depois os 2 grupos de vagas de fono recém-aprovados.
-3. **Pacientes: 0 comentários em 10 posts (28–29/11), qualquer que seja o CTA.** As três variantes de hoje (pergunta + privado, link no texto, pergunta final) ainda estão frescas. Medir pelo Messenger e pelo site em 48h antes de criar mais variantes.
-
-Nota técnica: na Biblioteca, end_date é exclusivo (para ver hoje, use end_date=amanhã), e a tabela só carrega mais linhas rolando o próprio elemento table.
+1. **VAGA + um caso concreto e visual continua vencendo.** "Adolescente que não quer ir pra escola, que se fecha no quarto" (32) e "criança que aceita só 3 ou 4 alimentos" (18) renderam em ~3h nos grupos campeões descansados. Nenhum formato novo superou o VAGA.
+2. **Grupo recém-entrado quase nunca rende no mesmo dia.** 7 dos 15 posts de profissionais de hoje ficaram pendentes, e os publicados em aquecimento tiveram 1–31 visualizações. A exceção foi Psicologia e RH (24,7 mil): publicou direto e deu 10 comentários. Amanhã: campeões com 3+ dias de descanso primeiro (Psicopedagogia Brasil, TCC, Psicologia Social, Fonoaudiologia 13 mil; Neuropsicopedagogia e Psicopedagogia Clínica a partir de 02/12) e entradas novas de manhã.
+3. **Pacientes: 0 comentários em 25 posts (27–30/11), 0–48 visualizações.** Nenhuma variante (dica, pergunta final, link, privado) mudou isso. O post de 14:24 em "Pais de crianças com TEA…" saiu duplicado e com 0 visualizações. Vale o Caiam decidir se reduz o volume de pacientes nos grupos e mede só pelo Messenger/site.
