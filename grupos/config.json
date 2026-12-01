@@ -1022,6 +1022,10 @@
     {
       "data": "2026-12-01",
       "texto": "10h: 'Autista não tem cara.' (18,9 mil) ainda revisa posts de novos participantes 5 dias após a entrada; grupo pequeno e ativo recém-entrado sem regras (Autismo 3,4 mil) publicou direto. Testando pergunta aberta sem palavra-chave (PAC-pergunta-frase) em pacientes; NEUROPSICOLOGIA teve post aprovado com 30+ comentários (notificação)."
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "11h: de novo sem grupo livre de profissionais de manhã (vários com post pendente há dias: Galera PSI, Indicação de Psicólogos Brasileiros, Dicas psicopedagógicas). Grupos pequenos sem regras entrados na rodada anterior (** PSICOPEDAGOGIA **, Fono Saúde & Educação) publicaram direto no 1º post: entrar em 2–3 grupos assim por rodada mantém o estoque."
     }
   ],
   "grupos_publica_direto": {
@@ -1071,6 +1075,7 @@
     "grupo mães de crianças autistas /groups/599650020995159/": "pac",
     "Eu Terapeuta Ocupacional /groups/1198753804944545/": "prof",
     "Autismo (3,4 mil) /groups/401725778579335/": "pac",
-    "** PSICOPEDAGOGIA ** /groups/508758759165906/": "prof"
+    "** PSICOPEDAGOGIA ** /groups/508758759165906/": "prof",
+    "Fonoaudiologia , Saúde & Educação /groups/1470604776580226/": "prof"
   }
 }
