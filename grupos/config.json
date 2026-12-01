@@ -496,6 +496,20 @@
       "link": "https://www.facebook.com/groups/990760614304170/",
       "entrou": "2026-12-01",
       "obs": "1,1 mil, 55 posts/mês, sem regras; 1º post caiu em pendente"
+    },
+    {
+      "nome": "Vamos falar sobre Psicologia?",
+      "categoria": "psicólogos",
+      "link": "https://www.facebook.com/groups/857196994740325/",
+      "entrou": "2026-12-01",
+      "obs": "2,3 mil, 23 posts/mês, sem regras; 1º post (01/12 17:48) publicado direto"
+    },
+    {
+      "nome": "Fonoaudiologia Neonatal e Pediátrica",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/551385978337604/",
+      "entrou": "2026-12-01",
+      "obs": "4,4 mil, 26 posts/mês, sem regras; foco disfagia/alimentação pediátrica"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -1182,6 +1196,7 @@
     "neuropsicopedagogia (1,6 mil) /groups/485277171841430/": "prof",
     "Psicologia e Psiquiatria - Debates /groups/167606953412368/": "prof",
     "mães atípicas /groups/1055675922799675/": "pac",
-    "PAI E MÃE DE AUTISTA /groups/751316024484509/": "pac"
+    "PAI E MÃE DE AUTISTA /groups/751316024484509/": "pac",
+    "Vamos falar sobre Psicologia? /groups/857196994740325/": "prof"
   }
 }
