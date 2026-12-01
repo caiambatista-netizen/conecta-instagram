@@ -468,6 +468,13 @@
       "publico": "profissionais",
       "entrada": "2026-12-01",
       "obs": "1,9 mil, aceita divulgação de atendimentos; publicou direto no 1º post"
+    },
+    {
+      "nome": "neuropsicopedagogia (1,6 mil)",
+      "url": "https://www.facebook.com/groups/485277171841430/",
+      "publico": "profissionais",
+      "entrada": "2026-12-01",
+      "obs": "sem regras, 38 posts/mês (muito conteúdo fora do tema); publicou direto no 1º post"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -1057,6 +1064,10 @@
     {
       "data": "2026-12-01",
       "texto": "Associações/grupos regionais pequenos de profissionais sem regras (Fonoaudiólogos do DF, 725) publicam direto no 1º post; grupo grande pode aceitar a página mas não dar caixa de post (Autistas adultos, 105 mil): checar 'Escreva algo...' antes de contar como opção."
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "12h44: pool de profissionais livres esgotado de novo (Fono RN/Brasil ainda com post de 25/11 pendente; FONOAUDIOLOGOS 2,4 mil caiu em pendente no 1º post). Grupos pequenos (1,6–1,9 mil) com descrição que aceita divulgação ou sem regras (AS PSICOLOGIAS Ψ, neuropsicopedagogia) publicaram direto no 1º post logo após a entrada."
     }
   ],
   "grupos_publica_direto": {
@@ -1110,6 +1121,7 @@
     "Fonoaudiologia , Saúde & Educação /groups/1470604776580226/": "prof",
     "Associação Profissional dos Fonoaudiólogos do DF /groups/252293401521281/": "prof",
     "mães atípicas unidas somos mais fortes /groups/2217292802034733/": "pac",
-    "AS PSICOLOGIAS Ψ /groups/AsPsicologias/": "prof"
+    "AS PSICOLOGIAS Ψ /groups/AsPsicologias/": "prof",
+    "neuropsicopedagogia (1,6 mil) /groups/485277171841430/": "prof"
   }
 }
