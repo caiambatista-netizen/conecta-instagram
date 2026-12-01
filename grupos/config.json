@@ -785,6 +785,12 @@
       "link": "https://www.facebook.com/groups/580560825942684/",
       "entrou": "2026-12-01",
       "obs": "6,8 mil, 88 posts/mês; regra: só conteúdo da área (AH/SD)"
+    },
+    {
+      "nome": "Grupo de Mães - Troca de experiências.",
+      "link": "https://www.facebook.com/groups/516686076903854/",
+      "entrou": "2026-12-01",
+      "obs": "13,4 mil, ~130 posts/dia, mães em geral, regras sem proibição de divulgação"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -1143,6 +1149,10 @@
     {
       "data": "2026-12-01",
       "texto": "Fim de tarde sem grupo livre de profissionais (6 prioridade com post pendente há 5–12 dias: Fono 13 mil, PNPE, NEUROPSICOLOGIA.pi, Neuropsicologia, PSICOPEDAGOGIA & APRENDIZAGEM, Psicopedagogia 7,4 mil). Busca por nicho estreito ('fonoaudiologia infantil', 'psicólogos brasil') ainda acha grupos pequenos sem regras que publicam direto no 1º post (Vamos falar sobre Psicologia?, Fono Neonatal e Pediátrica)."
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Noite: Psicanálise Online, Mural do psicólogo e Vagas Psicologia Social (todos em grupos_publica_direto) agora seguram posts em 'Aguardando aprovação'. Conferir o aviso no topo do grupo antes de contar com publica_direto. Grupos grandes de mães em geral (busca 'atraso de fala mães') são estoque novo de pacientes, mas vários proíbem promoção."
     }
   ],
   "grupos_publica_direto": {
