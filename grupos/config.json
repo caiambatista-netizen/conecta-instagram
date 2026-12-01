@@ -509,7 +509,7 @@
       "categoria": "fonoaudiólogos",
       "link": "https://www.facebook.com/groups/551385978337604/",
       "entrou": "2026-12-01",
-      "obs": "4,4 mil, 26 posts/mês, sem regras; foco disfagia/alimentação pediátrica"
+      "obs": "4,4 mil, 26 posts/mês, sem regras; foco disfagia/alimentação pediátrica; 1º post (01/12 18:10) publicado direto"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -1139,6 +1139,10 @@
     {
       "data": "2026-12-01",
       "texto": "Com prioridade/publica_direto de profissionais em descanso, vale anotar a hora exata em que um grupo prioridade libera (ex.: Psicopedagogia Clínica 16:11) e usar a espera para entradas/buscas. Monte sua clínica (/1711990055521845/) finalmente aprovou a página, mas o 1º post caiu em pendente."
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Fim de tarde sem grupo livre de profissionais (6 prioridade com post pendente há 5–12 dias: Fono 13 mil, PNPE, NEUROPSICOLOGIA.pi, Neuropsicologia, PSICOPEDAGOGIA & APRENDIZAGEM, Psicopedagogia 7,4 mil). Busca por nicho estreito ('fonoaudiologia infantil', 'psicólogos brasil') ainda acha grupos pequenos sem regras que publicam direto no 1º post (Vamos falar sobre Psicologia?, Fono Neonatal e Pediátrica)."
     }
   ],
   "grupos_publica_direto": {
@@ -1197,6 +1201,7 @@
     "Psicologia e Psiquiatria - Debates /groups/167606953412368/": "prof",
     "mães atípicas /groups/1055675922799675/": "pac",
     "PAI E MÃE DE AUTISTA /groups/751316024484509/": "pac",
-    "Vamos falar sobre Psicologia? /groups/857196994740325/": "prof"
+    "Vamos falar sobre Psicologia? /groups/857196994740325/": "prof",
+    "Fonoaudiologia Neonatal e Pediátrica /groups/551385978337604/": "prof"
   }
 }
