@@ -370,6 +370,26 @@
       "categoria": "psicólogos",
       "link": "https://www.facebook.com/groups/393799337471886/",
       "entrada": "2026-11-30"
+    },
+    {
+      "nome": "Fonoaudiologia Home Care",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/149069241905938/",
+      "entrou": "2026-11-30",
+      "obs": "3,4 mil, 25 posts/mês, sem regras; publica direto (30/11)"
+    },
+    {
+      "nome": "Fonoaudiólogos de Minas Gerais",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/260492274148837/",
+      "entrou": "2026-11-30",
+      "obs": "1,8 mil, 75 posts/mês, sem regras; post 30/11 pendente"
+    },
+    {
+      "nome": "Oportunidades na área de Fonoaudiologia",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/524617850975085/",
+      "obs": "6,8 mil, privado, grupo de vagas, 15 posts/mês; pedido de entrada 30/11 pendente"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -895,6 +915,10 @@
     {
       "data": "2026-11-30",
       "texto": "20:43: pool de profissionais esgotado à noite: todos os grupos que publicam direto estão em descanso e os demais têm post pendente; posts em grupos recém-entrados caíram em pendente (Fono RJ empregos, Psicologia Curitiba Procura e Divulgação). Priorizar entradas de manhã para os posts da noite terem grupo livre."
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Pool de profissionais esgotado à noite: grupos de fono pequenos e ativos (busca 'fonoaudiólogas') aceitam a página na hora; Fonoaudiologia Home Care publicou direto no 1º post. OPORTUNIDADES EM FONOAUDIOLOGIA - SP exige vaga de SP com contato completo: não usar."
     }
   ],
   "grupos_publica_direto": {
@@ -939,6 +963,8 @@
     "Psicologia e RH /groups/241068462955439/": "prof",
     "Amigos do autismo infantil /groups/1053507418982918/": "pac",
     "Jovens Psicólog@s de Curitiba /groups/749524085088434/": "prof",
-    "mães de autista /groups/647866596485682/": "pac"
+    "mães de autista /groups/647866596485682/": "pac",
+    "Fonoaudiologia Home Care /groups/149069241905938/": "prof",
+    "grupo mães de crianças autistas /groups/599650020995159/": "pac"
   }
 }
