@@ -447,6 +447,20 @@
       "link": "https://www.facebook.com/groups/508758759165906/",
       "entrou": "2026-12-01",
       "obs": "1,4 mil, 33 posts/mês, sem regras"
+    },
+    {
+      "nome": "Associação Profissional dos Fonoaudiólogos do DF",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/252293401521281/",
+      "entrou": "2026-12-01",
+      "obs": "725, 36 posts/mês, sem regras; publica direto (01/12)"
+    },
+    {
+      "nome": "Loja do Psicopedagogo",
+      "categoria": "psicopedagogos",
+      "link": "https://www.facebook.com/groups/1760964383935471/",
+      "entrou": "2026-12-01",
+      "obs": "6,9 mil, 19 posts/mês, regras sem proibição; 1º post 01/12 pendente"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -692,6 +706,12 @@
       "link": "https://www.facebook.com/groups/1287801343149898/",
       "entrou": "2026-12-01",
       "obs": "~430 posts/mês, sem regras"
+    },
+    {
+      "nome": "Autistas adultos.",
+      "link": "https://www.facebook.com/groups/paiseamigosdeautistaseoutrassindromes/",
+      "entrou": "2026-12-01",
+      "obs": "105 mil, 1.359 posts/mês; SEM caixa de post para a página (só comentar/responder)"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -1026,6 +1046,10 @@
     {
       "data": "2026-12-01",
       "texto": "11h: de novo sem grupo livre de profissionais de manhã (vários com post pendente há dias: Galera PSI, Indicação de Psicólogos Brasileiros, Dicas psicopedagógicas). Grupos pequenos sem regras entrados na rodada anterior (** PSICOPEDAGOGIA **, Fono Saúde & Educação) publicaram direto no 1º post: entrar em 2–3 grupos assim por rodada mantém o estoque."
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Associações/grupos regionais pequenos de profissionais sem regras (Fonoaudiólogos do DF, 725) publicam direto no 1º post; grupo grande pode aceitar a página mas não dar caixa de post (Autistas adultos, 105 mil): checar 'Escreva algo...' antes de contar como opção."
     }
   ],
   "grupos_publica_direto": {
@@ -1076,6 +1100,8 @@
     "Eu Terapeuta Ocupacional /groups/1198753804944545/": "prof",
     "Autismo (3,4 mil) /groups/401725778579335/": "pac",
     "** PSICOPEDAGOGIA ** /groups/508758759165906/": "prof",
-    "Fonoaudiologia , Saúde & Educação /groups/1470604776580226/": "prof"
+    "Fonoaudiologia , Saúde & Educação /groups/1470604776580226/": "prof",
+    "Associação Profissional dos Fonoaudiólogos do DF /groups/252293401521281/": "prof",
+    "mães atípicas unidas somos mais fortes /groups/2217292802034733/": "pac"
   }
 }
