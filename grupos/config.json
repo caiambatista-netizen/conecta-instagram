@@ -435,6 +435,18 @@
       "link": "https://www.facebook.com/groups/865596593477730/",
       "entrou": "2026-12-01",
       "obs": "1,7 mil, 36 posts/mês, sem regras"
+    },
+    {
+      "nome": "Fonoaudiologia , Saúde & Educação",
+      "link": "https://www.facebook.com/groups/1470604776580226/",
+      "entrou": "2026-12-01",
+      "obs": "1,9 mil, 14 posts/mês, sem regras"
+    },
+    {
+      "nome": "** PSICOPEDAGOGIA **",
+      "link": "https://www.facebook.com/groups/508758759165906/",
+      "entrou": "2026-12-01",
+      "obs": "1,4 mil, 33 posts/mês, sem regras"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -662,6 +674,12 @@
       "link": "https://www.facebook.com/groups/314512932237547/",
       "entrou": "2026-12-01",
       "obs": "5,4 mil, 23 posts/mês, sem regras"
+    },
+    {
+      "nome": "Comunidade Pró Autismo SEM CENSURA",
+      "link": "https://www.facebook.com/groups/2107165116243674/",
+      "entrou": "2026-12-01",
+      "obs": "2,6 mil, 385 posts/mês, regra só privacidade"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -988,6 +1006,10 @@
     {
       "data": "2026-12-01",
       "texto": "Manhã também sem grupo livre de profissionais (prioridade/publica_direto em descanso, Fono 13 mil e T.O. 19 mil ainda pendentes). Saída que funcionou: grupo pequeno de T.O. sem regras recém-entrado (Eu Terapeuta Ocupacional) publicou direto no 1º post; Fonoaudiologia- SC caiu em pendente. Reservar 1 das 3 entradas para a tentativa 2 do post 2."
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "10h: 'Autista não tem cara.' (18,9 mil) ainda revisa posts de novos participantes 5 dias após a entrada; grupo pequeno e ativo recém-entrado sem regras (Autismo 3,4 mil) publicou direto. Testando pergunta aberta sem palavra-chave (PAC-pergunta-frase) em pacientes; NEUROPSICOLOGIA teve post aprovado com 30+ comentários (notificação)."
     }
   ],
   "grupos_publica_direto": {
@@ -1035,6 +1057,7 @@
     "mães de autista /groups/647866596485682/": "pac",
     "Fonoaudiologia Home Care /groups/149069241905938/": "prof",
     "grupo mães de crianças autistas /groups/599650020995159/": "pac",
-    "Eu Terapeuta Ocupacional /groups/1198753804944545/": "prof"
+    "Eu Terapeuta Ocupacional /groups/1198753804944545/": "prof",
+    "Autismo (3,4 mil) /groups/401725778579335/": "pac"
   }
 }
