@@ -482,6 +482,20 @@
       "link": "https://www.facebook.com/groups/167606953412368/",
       "entrou": "2026-12-01",
       "obs": "12,4 mil, 138 posts/mês, sem regras; publicou direto no 1º post"
+    },
+    {
+      "nome": "Indicação de Psicólogos(as) Rio de Janeiro - RJ",
+      "categoria": "psicólogos",
+      "link": "https://www.facebook.com/groups/790928731044135/",
+      "entrou": "2026-12-01",
+      "obs": "5,6 mil, 79 posts/mês, sem regras; também tem pedidos de indicação de pacientes (bom para respostas)"
+    },
+    {
+      "nome": "Psicologia no Rio de janeiro",
+      "categoria": "psicólogos",
+      "link": "https://www.facebook.com/groups/990760614304170/",
+      "entrou": "2026-12-01",
+      "obs": "1,1 mil, 55 posts/mês, sem regras; 1º post caiu em pendente"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -739,6 +753,18 @@
       "link": "https://www.facebook.com/groups/1055675922799675/",
       "entrou": "2026-12-01",
       "obs": "470 posts/mês, sem regras; publicou direto no 1º post"
+    },
+    {
+      "nome": "TDAH, AUTISMO infantil/adolescentes BRASIL",
+      "link": "https://www.facebook.com/groups/tdaeautimobrasil/",
+      "entrou": "2026-12-01",
+      "obs": "1,6 mil, 37 posts/mês, sem regras"
+    },
+    {
+      "nome": "Pais de filhos com tdah",
+      "link": "https://www.facebook.com/groups/694435887280038/",
+      "entrou": "2026-12-01",
+      "obs": "1,2 mil, 17 posts/mês, sem regras"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -1085,6 +1111,10 @@
     {
       "data": "2026-12-01",
       "texto": "13h44: PSICANÁLISE FREUD EXPLICA (39,6 mil) aprovou o post de 30/11 e já passa de 15 comentários: grupo grande de psicanálise vale manter na rotação (descanso 3 dias). Grupos ativos sem regras e sem 'posts por dia' alto ainda publicam direto no 1º post (Psicologia e Psiquiatria - Debates 12,4 mil; mães atípicas 2,2 mil). Pacientes: testando dica sazonal (festas de fim de ano) em vez de pergunta pura."
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "15h: grupos regionais de psicólogos do RJ (Indicação de Psicólogos RJ 5,6 mil; Psicologia no Rio 1,1 mil) e Psicologia e Neuropsicologia Clínica moderam todo post da página (3 pendentes seguidos); Neuropsicopedagogia 22 mil segue publicando direto após 2 dias. Grupos de 'indicação de psicólogos' também recebem pedidos de pacientes: bons para respostas."
     }
   ],
   "grupos_publica_direto": {
