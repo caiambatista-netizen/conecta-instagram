@@ -510,6 +510,20 @@
       "link": "https://www.facebook.com/groups/551385978337604/",
       "entrou": "2026-12-01",
       "obs": "4,4 mil, 26 posts/mês, sem regras; foco disfagia/alimentação pediátrica; 1º post (01/12 18:10) publicado direto"
+    },
+    {
+      "nome": "Psicólogos Clínicos do ABC",
+      "categoria": "psicólogos",
+      "link": "https://www.facebook.com/groups/878419040028276/",
+      "entrou": "2026-12-01",
+      "obs": "697 membros, 32 posts/mês, só psicólogos formados/temas clínicos; publicou direto no 1º post"
+    },
+    {
+      "nome": "NEUROCIÊNCIA E COMPORTAMENTO",
+      "categoria": "neuropsicólogos/psicólogos",
+      "link": "https://www.facebook.com/groups/697554643605730/",
+      "entrou": "2026-12-01",
+      "obs": "25,8 mil, 79 posts/mês, sem regras; publicou direto no 1º post"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -1153,6 +1167,10 @@
     {
       "data": "2026-12-01",
       "texto": "Noite: Psicanálise Online, Mural do psicólogo e Vagas Psicologia Social (todos em grupos_publica_direto) agora seguram posts em 'Aguardando aprovação'. Conferir o aviso no topo do grupo antes de contar com publica_direto. Grupos grandes de mães em geral (busca 'atraso de fala mães') são estoque novo de pacientes, mas vários proíbem promoção."
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "20h: grupos já membros e nunca usados também moderam a página (Busque Psicólogos 6 mil, OPORTUNIDADES FONO SP 14,6 mil = pendente). O que segue publicando direto no 1º post: grupo recém-entrado sem regras, de nicho (Psicólogos Clínicos do ABC 697; NEUROCIÊNCIA E COMPORTAMENTO 25,8 mil). Busca \"vagas neuropsicologia\" achou grupo grande de neurociência sem regras."
     }
   ],
   "grupos_publica_direto": {
@@ -1212,6 +1230,8 @@
     "mães atípicas /groups/1055675922799675/": "pac",
     "PAI E MÃE DE AUTISTA /groups/751316024484509/": "pac",
     "Vamos falar sobre Psicologia? /groups/857196994740325/": "prof",
-    "Fonoaudiologia Neonatal e Pediátrica /groups/551385978337604/": "prof"
+    "Fonoaudiologia Neonatal e Pediátrica /groups/551385978337604/": "prof",
+    "Psicólogos Clínicos do ABC /groups/878419040028276/": "prof",
+    "NEUROCIÊNCIA E COMPORTAMENTO /groups/697554643605730/": "prof"
   }
 }
