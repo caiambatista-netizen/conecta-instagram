@@ -421,6 +421,20 @@
       "link": "https://www.facebook.com/groups/abrapsi/",
       "entrou": "2026-11-30",
       "obs": "7,6 mil; regras: só científico, sem holísticos, sem atendimento gratuito; post 30/11 pendente"
+    },
+    {
+      "nome": "Eu Terapeuta Ocupacional",
+      "categoria": "terapeutas ocupacionais",
+      "link": "https://www.facebook.com/groups/1198753804944545/",
+      "entrou": "2026-12-01",
+      "obs": "1,8 mil, 33 posts/mês, sem regras; publica direto (01/12)"
+    },
+    {
+      "nome": "Fonoaudiologia- SC",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/865596593477730/",
+      "entrou": "2026-12-01",
+      "obs": "1,7 mil, 36 posts/mês, sem regras"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -642,6 +656,12 @@
       "nome": "Mães Atípicas (7,2 mil)",
       "link": "https://www.facebook.com/groups/2973713736244035/",
       "obs": "entrada pedida 30/11 13:50; às 20:13 ainda 'em análise' — confirmar antes de postar"
+    },
+    {
+      "nome": "CRIANÇAS ESPECIAIS",
+      "link": "https://www.facebook.com/groups/314512932237547/",
+      "entrou": "2026-12-01",
+      "obs": "5,4 mil, 23 posts/mês, sem regras"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -1010,6 +1030,7 @@
     "Jovens Psicólog@s de Curitiba /groups/749524085088434/": "prof",
     "mães de autista /groups/647866596485682/": "pac",
     "Fonoaudiologia Home Care /groups/149069241905938/": "prof",
-    "grupo mães de crianças autistas /groups/599650020995159/": "pac"
+    "grupo mães de crianças autistas /groups/599650020995159/": "pac",
+    "Eu Terapeuta Ocupacional /groups/1198753804944545/": "prof"
   }
 }

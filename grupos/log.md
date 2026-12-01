@@ -254,3 +254,7 @@
 | 2026-12-01 08:50 | profissionais | escolha | pulados: Fonoaudiologia 13 mil (post 24/11 pendente) e Terapeutas ocupacionais 19 mil (pendente); Neuropsicopedagogia só libera 14:45; demais prioridade/publica_direto < 2–3 dias; Psicopedagogia Brasil sem link (busca não achou) | - |
 | 2026-12-01 08:55 | Eu Terapeuta Ocupacional (1,8 mil, 33 posts/mês, sem regras) | entrada (profissionais) | aprovado na hora | https://www.facebook.com/groups/1198753804944545/ |
 | 2026-12-01 08:58 | Eu Terapeuta Ocupacional (aquecimento, entrou 08:55; 1º post da Conecta) | profissionais · post (VAGA-to-autonomia-v1: 'travam nas tarefas do dia a dia: se vestir, talheres, mochila, rotina da manhã', TEA/TDAH, orientação aos pais) | publicado (tentativa 1; 'Publicados · 1') | https://www.facebook.com/groups/1198753804944545/my_posted_content |
+| 2026-12-01 09:02 | busca posts 'alguém indica psicóloga online' | pacientes · resposta | nenhuma: só resultados de 2–17/11 ou de profissionais | - |
+| 2026-12-01 09:05 | Fonoaudiologia- SC (1,7 mil, 36 posts/mês, sem regras) | entrada (profissionais) | aprovado na hora | https://www.facebook.com/groups/865596593477730/ |
+| 2026-12-01 09:07 | CRIANÇAS ESPECIAIS (5,4 mil, 23 posts/mês, sem regras) | entrada (pacientes) | aprovado na hora | https://www.facebook.com/groups/314512932237547/ |
+| 2026-12-01 09:06 | FONOAudiólogas (RS, 3 mil) / Fonoaudiologia em Ribeirão Preto | busca | pulados: 1 post/mês; regra proíbe divulgação fora da região | /groups/503345463058015/ · /groups/1615524325347538/ |
