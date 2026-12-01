@@ -765,6 +765,12 @@
       "link": "https://www.facebook.com/groups/694435887280038/",
       "entrou": "2026-12-01",
       "obs": "1,2 mil, 17 posts/mês, sem regras"
+    },
+    {
+      "nome": "Pais de crianças com altas habilidades/Superdotação e superdotados adultos",
+      "link": "https://www.facebook.com/groups/580560825942684/",
+      "entrou": "2026-12-01",
+      "obs": "6,8 mil, 88 posts/mês; regra: só conteúdo da área (AH/SD)"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -1115,6 +1121,10 @@
     {
       "data": "2026-12-01",
       "texto": "15h: grupos regionais de psicólogos do RJ (Indicação de Psicólogos RJ 5,6 mil; Psicologia no Rio 1,1 mil) e Psicologia e Neuropsicologia Clínica moderam todo post da página (3 pendentes seguidos); Neuropsicopedagogia 22 mil segue publicando direto após 2 dias. Grupos de 'indicação de psicólogos' também recebem pedidos de pacientes: bons para respostas."
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Com prioridade/publica_direto de profissionais em descanso, vale anotar a hora exata em que um grupo prioridade libera (ex.: Psicopedagogia Clínica 16:11) e usar a espera para entradas/buscas. Monte sua clínica (/1711990055521845/) finalmente aprovou a página, mas o 1º post caiu em pendente."
     }
   ],
   "grupos_publica_direto": {
@@ -1171,6 +1181,7 @@
     "AS PSICOLOGIAS Ψ /groups/AsPsicologias/": "prof",
     "neuropsicopedagogia (1,6 mil) /groups/485277171841430/": "prof",
     "Psicologia e Psiquiatria - Debates /groups/167606953412368/": "prof",
-    "mães atípicas /groups/1055675922799675/": "pac"
+    "mães atípicas /groups/1055675922799675/": "pac",
+    "PAI E MÃE DE AUTISTA /groups/751316024484509/": "pac"
   }
 }
