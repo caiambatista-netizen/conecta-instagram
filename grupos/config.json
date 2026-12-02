@@ -548,6 +548,18 @@
       "link": "https://www.facebook.com/groups/1493070557675705/",
       "entrou": "2026-12-01",
       "obs": "2,2 mil; aprovado 01/12, mas SEM caixa de post para a página: não usar para posts"
+    },
+    {
+      "nome": "Psicologia Clínica",
+      "link": "https://www.facebook.com/groups/3833449643385640/",
+      "entrou": "2026-12-02",
+      "publico": "profissionais"
+    },
+    {
+      "nome": "Psicanálise a Ciência do Inconsciente",
+      "link": "https://www.facebook.com/groups/143032345903172/",
+      "entrou": "2026-12-02",
+      "publico": "profissionais"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -1225,6 +1237,10 @@
     {
       "data": "2026-12-01",
       "texto": "Nenhum formato superou o VAGA (único formato em profissionais em 01/12: 156 coment. em ~22 posts aprovados, 7,1/post). Dentro do VAGA, 'psicanalistas e psicólogos' + lista de demandas de adulto (ansiedade, relacionamento, luto, vazio) + 'nunca fizeram terapia' rendeu 111 coment. no 1º post em PSICANÁLISE FREUD EXPLICA: abrir o VAGA para psicanalistas é um nicho novo forte. Grupos recém-entrados (aquecimento) ficaram em 0–30 visualizações e 0–2 coment.; pacientes seguem em 0 coment. (8 posts, 24 visualizações)."
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "9h: GRUPO DE MAMÃES ♡ (717 mil) modera posts da página (pendente); Mamães (31,6 mil) publica direto. Post de pacientes em 'mãe de crianças com autismo' (26/11) sumiu sem aparecer em Removidos: tratar como removido e não voltar. Buscas de grupos de psicanálise acharam 'Psicanálise a Ciência do Inconsciente' (25,5 mil, sem regras) para testar o nicho psicanalistas que rendeu 111 coment. no FREUD EXPLICA."
     }
   ],
   "grupos_publica_direto": {
@@ -1288,6 +1304,7 @@
     "Psicólogos Clínicos do ABC /groups/878419040028276/": "prof",
     "NEUROCIÊNCIA E COMPORTAMENTO /groups/697554643605730/": "prof",
     "Profissão Fonoaudiologo /groups/367573263439753/": "prof",
-    "Amigos da Psicologia. /groups/amigosdapsicologia/": "prof"
+    "Amigos da Psicologia. /groups/amigosdapsicologia/": "prof",
+    "Mamães (31,6 mil) /groups/996350234440562/": "pac"
   }
 }
