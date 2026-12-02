@@ -553,13 +553,29 @@
       "nome": "Psicologia Clínica",
       "link": "https://www.facebook.com/groups/3833449643385640/",
       "entrou": "2026-12-02",
-      "publico": "profissionais"
+      "publico": "profissionais",
+      "categoria": "psicólogos",
+      "obs": "6,6 mil; entrou 02/12; 1º post pendente"
     },
     {
       "nome": "Psicanálise a Ciência do Inconsciente",
       "link": "https://www.facebook.com/groups/143032345903172/",
       "entrou": "2026-12-02",
-      "publico": "profissionais"
+      "publico": "profissionais",
+      "categoria": "psicanalistas",
+      "obs": "25,5 mil, 150 posts/mês; entrou 02/12; 1º post pendente"
+    },
+    {
+      "nome": "Psicanalistas brasileiros",
+      "link": "https://www.facebook.com/groups/478059196753641/",
+      "categoria": "psicanalistas",
+      "obs": "2,1 mil, 64 posts/mês, sem regras; entrou 02/12; 1º post pendente"
+    },
+    {
+      "nome": "PSICANÁLISE Ribeirão Preto/Brasil",
+      "link": "https://www.facebook.com/groups/2682608875338202/",
+      "categoria": "psicanalistas",
+      "obs": "20,6 mil; entrou 02/12; 1º post RECUSADO pelos admins: não postar"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -1241,6 +1257,10 @@
     {
       "data": "2026-12-02",
       "texto": "9h: GRUPO DE MAMÃES ♡ (717 mil) modera posts da página (pendente); Mamães (31,6 mil) publica direto. Post de pacientes em 'mãe de crianças com autismo' (26/11) sumiu sem aparecer em Removidos: tratar como removido e não voltar. Buscas de grupos de psicanálise acharam 'Psicanálise a Ciência do Inconsciente' (25,5 mil, sem regras) para testar o nicho psicanalistas que rendeu 111 coment. no FREUD EXPLICA."
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Manhã de 02/12: 4 posts de profissionais em grupos de 'aquecimento' (entrada há <1 dia) caíram todos em pendente e 1 foi recusado (PSICANÁLISE Ribeirão Preto, /2682608875338202/: não postar mais). Grupo recém-entrado quase nunca publica direto para a página; quando prioridade/publica_direto estão em descanso, melhor agendar o post para quando liberarem (ex.: Psicopedagogos 12:28) do que queimar grupos novos."
     }
   ],
   "grupos_publica_direto": {
