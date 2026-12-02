@@ -1346,6 +1346,10 @@
     {
       "data": "2026-12-02",
       "texto": "14h: de novo o padrão 'grupo regional pequeno de psicólogos que aceita serviços' publicou direto no 1º post logo após entrar (Psicologia Zona Oeste SP); grupo gigante de mães geral (Mamae de primeira viagem, 358 mil) também publicou direto, enquanto grupo de nicho TDAH (CONVIVENDO COM TDAH) segurou em pendente. Quando prioridade está em descanso, buscar 'psicologia <bairro/cidade>' e grupos de mães gerais grandes."
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "A página já é membro de grupos grandes que nunca entraram no log (ex.: PSICANÁLISE CLÍNICA, 56,8 mil, 108 posts/dia, publica direto, último post 05/10). Antes de pedir entrada em grupo novo, buscar o tema e procurar o botão 'Acessar' (= já membro)."
     }
   ],
   "grupos_publica_direto": {
@@ -1416,6 +1420,7 @@
     "Psicólogos da Zona Oeste - RJ /groups/1416284971789164/": "prof",
     "Psicologia Zona Oeste SP (884) /groups/300901510582463/": "prof",
     "Mamae de primeira viagem (358,8 mil) /groups/518567304960705/": "pac",
-    "Psicologia BH - Eventos & Cursos /groups/152361641603027/": "prof"
+    "Psicologia BH - Eventos & Cursos /groups/152361641603027/": "prof",
+    "PSICANÁLISE CLÍNICA (56,8 mil) /groups/pscanaliseclinica/": "prof"
   }
 }
