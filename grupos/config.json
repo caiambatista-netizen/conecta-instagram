@@ -576,6 +576,27 @@
       "link": "https://www.facebook.com/groups/2682608875338202/",
       "categoria": "psicanalistas",
       "obs": "20,6 mil; entrou 02/12; 1º post RECUSADO pelos admins: não postar"
+    },
+    {
+      "nome": "Terapia Cognitivo-Comportamental e Neurociência",
+      "categoria": "psicólogos TCC",
+      "link": "https://www.facebook.com/groups/332601226794896/",
+      "entrou": "2026-12-02",
+      "obs": "4,3 mil, 72 posts/mês, sem regras; 1º post pendente"
+    },
+    {
+      "nome": "Neurociência e Comportamento - Livros, matérias, artigos etc.",
+      "categoria": "psicólogos/neuropsicólogos",
+      "link": "https://www.facebook.com/groups/1136132226559648/",
+      "entrou": "2026-12-02",
+      "obs": "10,6 mil, 75 posts/mês, sem regras; participação da página em análise"
+    },
+    {
+      "nome": "Fonoaudiólogos de Santa Catarina",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/1585400501536857/",
+      "entrou": "2026-12-02",
+      "obs": "967, 19 posts/mês, aceita oportunidades de trabalho; publicou direto no 1º post"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -875,6 +896,12 @@
       "link": "https://www.facebook.com/groups/450390745324214/",
       "entrou": "2026-12-01",
       "obs": "18 mil, 505 posts/mês, sem regras"
+    },
+    {
+      "nome": "Mamae de primeira viagem",
+      "link": "https://www.facebook.com/groups/518567304960705/",
+      "entrou": "2026-12-02",
+      "obs": "358,8 mil, 631 posts/dia, sem regras"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -1261,6 +1288,10 @@
     {
       "data": "2026-12-02",
       "texto": "Manhã de 02/12: 4 posts de profissionais em grupos de 'aquecimento' (entrada há <1 dia) caíram todos em pendente e 1 foi recusado (PSICANÁLISE Ribeirão Preto, /2682608875338202/: não postar mais). Grupo recém-entrado quase nunca publica direto para a página; quando prioridade/publica_direto estão em descanso, melhor agendar o post para quando liberarem (ex.: Psicopedagogos 12:28) do que queimar grupos novos."
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "11h: de novo sem grupo livre de prof. de manhã; 2 grupos novos maiores (TCC e Neurociência 4–10 mil) caíram em pendente/análise, mas associação regional pequena de fono que aceita 'oportunidades de trabalho' (Fono SC, 967) publicou direto no 1º post. Pacientes: grupo de mães geral muito ativo já membro e nunca usado (Grupo de Mães - Troca de experiências, 125 posts/dia) publicou direto; busca em posts recentes achou pedido de ajuda real (esposo com diagnóstico de autismo adulto) para resposta."
     }
   ],
   "grupos_publica_direto": {
@@ -1325,6 +1356,8 @@
     "NEUROCIÊNCIA E COMPORTAMENTO /groups/697554643605730/": "prof",
     "Profissão Fonoaudiologo /groups/367573263439753/": "prof",
     "Amigos da Psicologia. /groups/amigosdapsicologia/": "prof",
-    "Mamães (31,6 mil) /groups/996350234440562/": "pac"
+    "Mamães (31,6 mil) /groups/996350234440562/": "pac",
+    "Grupo de Mães - Troca de experiências. (13,4 mil) /groups/516686076903854/": "pac",
+    "Fonoaudiólogos de Santa Catarina (967) /groups/1585400501536857/": "prof"
   }
 }
