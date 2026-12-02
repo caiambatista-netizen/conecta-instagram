@@ -1188,6 +1188,10 @@
     {
       "data": "2026-12-01",
       "texto": "21h: com todos os grupos de profissionais em descanso, as buscas por termo de profissão estão esgotadas (só voltam estudantes/holísticos/já avaliados). 'fonoaudiólogos brasil' ainda achou Profissão Fonoaudiologo (2,9 mil, sem regras) que publicou direto no 1º post. Grupos de pacientes com post há 5+ dias (ex.: Autismo 15,2 mil) seguem publicando direto."
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Fim do dia: todos os grupos de profissionais que publicam direto estão em descanso e ~25 grupos têm post da Conecta pendente; à noite só sobram grupos novos (aquecimento). Entrar de manhã em 2–3 grupos de profissionais ativos (ex.: Psicologia Clínica /groups/3833449643385640/) para ter estoque às 21h. 'Psicologia e PsicAnalise_SP' não tem caixa de post para páginas."
     }
   ],
   "grupos_publica_direto": {
@@ -1250,6 +1254,7 @@
     "Fonoaudiologia Neonatal e Pediátrica /groups/551385978337604/": "prof",
     "Psicólogos Clínicos do ABC /groups/878419040028276/": "prof",
     "NEUROCIÊNCIA E COMPORTAMENTO /groups/697554643605730/": "prof",
-    "Profissão Fonoaudiologo /groups/367573263439753/": "prof"
+    "Profissão Fonoaudiologo /groups/367573263439753/": "prof",
+    "Amigos da Psicologia. /groups/amigosdapsicologia/": "prof"
   }
 }
