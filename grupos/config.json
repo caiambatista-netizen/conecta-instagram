@@ -604,6 +604,13 @@
       "categoria": "psicólogos",
       "entrou": "2026-12-02",
       "obs": "1,2 mil, 58 posts/mês, sem regras; publica direto"
+    },
+    {
+      "nome": "Psicologia BH - Eventos & Cursos",
+      "link": "https://www.facebook.com/groups/152361641603027/",
+      "categoria": "psicólogos",
+      "entrou": "2026-12-02",
+      "obs": "6,7 mil, 27 posts/mês, aceita divulgação de eventos"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -909,6 +916,12 @@
       "link": "https://www.facebook.com/groups/518567304960705/",
       "entrou": "2026-12-02",
       "obs": "358,8 mil, 631 posts/dia, sem regras"
+    },
+    {
+      "nome": "Maternidade!",
+      "link": "https://www.facebook.com/groups/397776484385679/",
+      "entrou": "2026-12-02",
+      "obs": "22,7 mil, ~175 posts/dia, sem regras"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -1299,6 +1312,10 @@
     {
       "data": "2026-12-02",
       "texto": "11h: de novo sem grupo livre de prof. de manhã; 2 grupos novos maiores (TCC e Neurociência 4–10 mil) caíram em pendente/análise, mas associação regional pequena de fono que aceita 'oportunidades de trabalho' (Fono SC, 967) publicou direto no 1º post. Pacientes: grupo de mães geral muito ativo já membro e nunca usado (Grupo de Mães - Troca de experiências, 125 posts/dia) publicou direto; busca em posts recentes achou pedido de ajuda real (esposo com diagnóstico de autismo adulto) para resposta."
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Quase todos os grupos médios de psicólogos (DIVULGA PSICO, Psicologia Clínica - Brasil, Galera PSI, Indicação de Psicólogos Brasileiros, Psicologia Curitiba) seguram posts da página em 'Pendente' por 6+ dias: tratar como não aprovam. Grupos regionais pequenos e ativos sem regras (ex.: Psicólogos da Zona Oeste - RJ) publicam direto na entrada."
     }
   ],
   "grupos_publica_direto": {
