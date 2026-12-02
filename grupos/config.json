@@ -21,7 +21,8 @@
       "comentarios_por_post_21a24": 27.0,
       "comentarios_por_post_26a28": 17.0,
       "comentarios_por_post_26a29": 25.5,
-      "comentarios_por_post_27a30": 44.0
+      "comentarios_por_post_27a30": 44.0,
+      "comentarios_por_post_28a01": 23.0
     },
     {
       "nome": "Psicopedagogia e psicologia na Educação PNPE",
@@ -65,7 +66,8 @@
       "link": "https://www.facebook.com/groups/1090015912535279/",
       "comentarios_por_post_26a28": 97.0,
       "comentarios_por_post_26a29": 99.0,
-      "comentarios_por_post_27a30": 73.5
+      "comentarios_por_post_27a30": 73.5,
+      "comentarios_por_post_28a01": 64.0
     },
     {
       "nome": "Vagas para Psicologo SP",
@@ -103,7 +105,9 @@
       "nome": "Terapia Ocupacional - Saúde Funcional",
       "categoria": "terapeutas ocupacionais",
       "link": "https://www.facebook.com/groups/444665502277354/",
-      "comentarios_por_post_27a30": 5.0
+      "comentarios_por_post_27a30": 5.0,
+      "prioridade": true,
+      "comentarios_por_post_28a01": 21.0
     },
     {
       "nome": "PSICOPEDAGOGIA & APRENDIZAGEM",
@@ -308,7 +312,8 @@
       "comentarios_por_post_26a28": 10.0,
       "obs": "link a confirmar; VAGA 28/11 21:57 = 12 coment., 394 visualizações",
       "comentarios_por_post_26a29": 12.0,
-      "comentarios_por_post_27a30": 12.0
+      "comentarios_por_post_27a30": 12.0,
+      "comentarios_por_post_28a01": 12.0
     },
     {
       "nome": "PSICÓLOGOS DA BAHIA",
@@ -352,7 +357,9 @@
       "categoria": "psicanalistas e psicólogos",
       "link": "https://www.facebook.com/groups/265513023602012/",
       "entrou": "2026-11-30",
-      "obs": "39,6 mil, 16 posts/dia, regras só pedem respeito; 1º post pendente"
+      "obs": "39,6 mil, 16 posts/dia, regras só pedem respeito; 1º post pendente",
+      "prioridade": true,
+      "comentarios_por_post_28a01": 111.0
     },
     {
       "nome": "Psicologia Curitiba e Região",
@@ -406,7 +413,8 @@
       "entrou": "2026-11-30",
       "prioridade": true,
       "comentarios_por_post_27a30": 10.0,
-      "obs": "24,7 mil, 305 posts/mês, sem regras; 1º post (30/11 11:47) publicado direto = 10 coment., 359 visualizações"
+      "obs": "24,7 mil, 305 posts/mês, sem regras; 1º post (30/11 11:47) publicado direto = 10 coment., 359 visualizações",
+      "comentarios_por_post_28a01": 12.0
     },
     {
       "nome": "Análise do comportamento_Dicas e oportunidades",
@@ -460,7 +468,9 @@
       "categoria": "psicopedagogos",
       "link": "https://www.facebook.com/groups/1760964383935471/",
       "entrou": "2026-12-01",
-      "obs": "6,9 mil, 19 posts/mês, regras sem proibição; 1º post 01/12 pendente"
+      "obs": "6,9 mil, 19 posts/mês, regras sem proibição; 1º post 01/12 pendente",
+      "prioridade": true,
+      "comentarios_por_post_28a01": 10.0
     },
     {
       "nome": "AS PSICOLOGIAS Ψ",
@@ -531,6 +541,13 @@
       "link": "https://www.facebook.com/groups/367573263439753/",
       "entrou": "2026-12-01",
       "obs": "2,9 mil, 91 posts/mês, sem regras; publica direto (01/12)"
+    },
+    {
+      "nome": "Psicologia e PsicAnalise_SP",
+      "categoria": "psicólogos e psicanalistas",
+      "link": "https://www.facebook.com/groups/1493070557675705/",
+      "entrou": "2026-12-01",
+      "obs": "2,2 mil; aprovado 01/12, mas SEM caixa de post para a página: não usar para posts"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -818,6 +835,18 @@
       "link": "https://www.facebook.com/groups/996350234440562/",
       "entrou": "2026-12-01",
       "obs": "31,6 mil, ~319 posts/dia, mães de primeira viagem/bebês, sem regras"
+    },
+    {
+      "nome": "GRUPO DE MAMÃES ♡",
+      "link": "https://www.facebook.com/groups/grupodemamaes/",
+      "entrou": "2026-12-01",
+      "obs": "717 mil, 317 posts/mês, sem regras"
+    },
+    {
+      "nome": "Mamães de prematuros",
+      "link": "https://www.facebook.com/groups/450390745324214/",
+      "entrou": "2026-12-01",
+      "obs": "18 mil, 505 posts/mês, sem regras"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -982,7 +1011,8 @@
     {
       "nome": "Autismo (15,2 mil)",
       "motivo": "2 posts aprovados (24–25/11) e 0 comentários",
-      "desde": "2026-11-25"
+      "desde": "2026-11-25",
+      "obs": "ATENÇÃO: recebeu post em 01/12 21:07 mesmo pausado (7 visualizações, 0 coment.). A rodada precisa checar grupos_pausados."
     },
     {
       "nome": "Grupo das mães de disléxicos, TDAH, autistas e outros transtornos.",
@@ -1025,41 +1055,40 @@
       "motivo": "2 posts aprovados em 28/11 (09:32 e 19:59) com 1–4 visualizações e 0 comentários",
       "desde": "2026-11-30",
       "obs": "nome em minúsculas no Facebook; conferir se é o grupo de 19 mil ou o 'Terapeutas Ocupacionais' prioridade antes de postar em qualquer grupo de T.O. com esse nome"
+    },
+    {
+      "nome": "Derepente mãe de autista.!",
+      "motivo": "2 posts aprovados (29/11 e 01/12), 37 visualizações, 0 comentários",
+      "desde": "2026-12-01"
     }
   ],
   "textos_campeoes": {
-    "atualizado": "2026-11-30 22h",
-    "obs": "Imitar o formato/ritmo; nunca copiar idêntico. Janela 27–30/11 (posts de 30/11 ainda frescos).",
+    "atualizado": "2026-12-01 22h",
+    "obs": "Imitar o formato/ritmo; nunca copiar idêntico. Janela 28/11–01/12.",
     "profissionais": [
       {
         "grupo": "Vagas para Psicólogos Brasil",
-        "comentarios": 115,
-        "visualizacoes": 2631,
+        "comentarios": 119,
+        "visualizacoes": 2721,
         "data": "2026-11-28",
         "inicio": "VAGA: psicólogos(as) que atendem online 💚 A Conecta Terapias está ampliando sua rede de profissionais para aproximar pessoas que procuram atendimento psicológico online de psicólogos compatíveis. Temos recebido procura de pessoas que querem começar terapia, mas muitas ainda não sabem por onde iniciar. Queremos contar com mais profissionais para que cada pessoa encontre alguém alinhado à sua necessidade."
       },
       {
-        "grupo": "Neuropsicopedagogia",
-        "comentarios": 44,
-        "visualizacoes": 1546,
-        "data": "2026-11-29",
-        "inicio": "VAGA: neuropsicopedagogos que atendem online 💚 Nas últimas semanas, avaliação e intervenção neuropsicopedagógica viraram um dos pedidos que mais chegam na Conecta Terapias. São famílias de crianças com dificuldade de aprendizagem, TDAH e TEA procurando alguém preparado, e queremos mais profissionais para encaminhar."
+        "grupo": "PSICANÁLISE FREUD EXPLICA",
+        "comentarios": 111,
+        "visualizacoes": 2082,
+        "data": "2026-12-01",
+        "horas": "~10h no ar",
+        "inicio": "VAGA: psicanalistas e psicólogos(as) que atendem online 💚 Tem chegado muita gente na Conecta Terapias procurando um espaço de escuta de verdade: adultos com uma ansiedade que não passa, questões de relacionamento, luto, aquela sensação de vazio que ninguém consegue nomear. Muitos nunca fizeram terapia e não sabem com quem começar."
       }
     ],
-    "destaque_30_11": {
-      "grupo": "Vagas para Psicólogos Brasil",
-      "comentarios": 32,
-      "visualizacoes": 673,
-      "horas": "~3,5h no ar",
-      "inicio": "VAGA: psicólogos(as) que atendem online 💚 Um pedido tem chegado quase todo dia na Conecta Terapias: pais de adolescentes que travaram por ansiedade. O filho que não quer mais ir pra escola, que se fecha no quarto, que tem crise antes de prova."
-    },
     "pacientes": [
       {
         "grupo": "Autismo em mulheres adultas",
         "comentarios": 0,
-        "visualizacoes": 48,
+        "visualizacoes": 60,
         "data": "2026-11-30",
-        "obs": "0 comentários em todos os 25 posts de pacientes 27–30/11; escolhido pelo alcance",
+        "obs": "0 comentários em todos os posts de pacientes 28/11–01/12; escolhido pelo alcance",
         "inicio": "Muita mulher só começa a entender a própria história depois dos 30, 40 anos. E aí vem outra pergunta: com quem eu converso sobre isso agora? 💚 Nem todo profissional tem experiência com neurodivergência em mulheres adultas, e procurar alguém que entenda sem você precisar explicar tudo do zero cansa."
       }
     ]
@@ -1192,6 +1221,10 @@
     {
       "data": "2026-12-01",
       "texto": "Fim do dia: todos os grupos de profissionais que publicam direto estão em descanso e ~25 grupos têm post da Conecta pendente; à noite só sobram grupos novos (aquecimento). Entrar de manhã em 2–3 grupos de profissionais ativos (ex.: Psicologia Clínica /groups/3833449643385640/) para ter estoque às 21h. 'Psicologia e PsicAnalise_SP' não tem caixa de post para páginas."
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Nenhum formato superou o VAGA (único formato em profissionais em 01/12: 156 coment. em ~22 posts aprovados, 7,1/post). Dentro do VAGA, 'psicanalistas e psicólogos' + lista de demandas de adulto (ansiedade, relacionamento, luto, vazio) + 'nunca fizeram terapia' rendeu 111 coment. no 1º post em PSICANÁLISE FREUD EXPLICA: abrir o VAGA para psicanalistas é um nicho novo forte. Grupos recém-entrados (aquecimento) ficaram em 0–30 visualizações e 0–2 coment.; pacientes seguem em 0 coment. (8 posts, 24 visualizações)."
     }
   ],
   "grupos_publica_direto": {
