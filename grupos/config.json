@@ -625,6 +625,20 @@
       "link": "https://www.facebook.com/groups/300901510582463/",
       "entrou": "2026-12-02",
       "obs": "884, 29 posts/mês; aceita serviços/profissionais; publicou direto no 1º post (02/12 13:46)"
+    },
+    {
+      "nome": "ORIENTAÇÃO ESCOLAR E FAMILIAR PSICOPEDAGOGIA CLINICA",
+      "categoria": "psicopedagogos",
+      "link": "https://www.facebook.com/groups/GRUPOAEE/",
+      "entrou": "2026-12-02",
+      "obs": "4,3 mil, 14 posts/mês; 1º post 02/12 pendente"
+    },
+    {
+      "nome": "Ato Falho - Psicanálise e Cinema",
+      "categoria": "psicanalistas e psicólogos",
+      "link": "https://www.facebook.com/groups/195213773864824/",
+      "entrou": "2026-12-02",
+      "obs": "22,1 mil, 674 posts/mês, sem regras; 1º post 02/12 pendente"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -1350,6 +1364,10 @@
     {
       "data": "2026-12-02",
       "texto": "A página já é membro de grupos grandes que nunca entraram no log (ex.: PSICANÁLISE CLÍNICA, 56,8 mil, 108 posts/dia, publica direto, último post 05/10). Antes de pedir entrada em grupo novo, buscar o tema e procurar o botão 'Acessar' (= já membro)."
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Com prioridade/publica_direto de prof. em descanso, grupos novos tiveram ~50% de pendência na 1ª postagem (GRUPOAEE e Ato Falho pendentes; Zona Oeste RJ/SP e Psicologia BH publicaram direto). Quando faltar só ~30 min para um grupo prioridade liberar, vale esperar por ele em vez de gastar entradas."
     }
   ],
   "grupos_publica_direto": {
