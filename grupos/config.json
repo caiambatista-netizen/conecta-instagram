@@ -639,6 +639,20 @@
       "link": "https://www.facebook.com/groups/195213773864824/",
       "entrou": "2026-12-02",
       "obs": "22,1 mil, 674 posts/mês, sem regras; 1º post 02/12 pendente"
+    },
+    {
+      "nome": "Psicologia Recife",
+      "categoria": "psicólogos",
+      "link": "https://www.facebook.com/groups/psirecife/",
+      "entrou": "2026-12-02",
+      "obs": "1,8 mil, 12 posts/mês, aceita vagas; 1º post pendente (análise de novos participantes)"
+    },
+    {
+      "nome": "Psicologia Goiânia",
+      "categoria": "psicólogos",
+      "link": "https://www.facebook.com/groups/249218988553880/",
+      "entrou": "2026-12-02",
+      "obs": "7,1 mil, 17 posts/mês, regras permitem vagas e divulgação de profissionais; 1º post pendente"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -962,6 +976,12 @@
       "link": "https://www.facebook.com/groups/1417739065122182/",
       "entrou": "2026-12-02",
       "obs": "3,7 mil, ~25 posts/dia, sem regras escritas"
+    },
+    {
+      "nome": "Mamães e Futuras Mamães 😍🤰🤱",
+      "link": "https://www.facebook.com/groups/357124851995914/",
+      "entrou": "2026-12-02",
+      "obs": "17,8 mil, ~56 posts/dia, sem regras escritas"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -1368,6 +1388,10 @@
     {
       "data": "2026-12-02",
       "texto": "Com prioridade/publica_direto de prof. em descanso, grupos novos tiveram ~50% de pendência na 1ª postagem (GRUPOAEE e Ato Falho pendentes; Zona Oeste RJ/SP e Psicologia BH publicaram direto). Quando faltar só ~30 min para um grupo prioridade liberar, vale esperar por ele em vez de gastar entradas."
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Descanso de grupo prioridade deve contar da data em que o post APARECEU (aprovação), não da criação: FREUD EXPLICA criado 30/11 mas publicado 01/12 11:59 (libera 03/12 ~12h). Grupos regionais recém-entrados (Recife, Goiânia) caíram em pendente no 1º post; o que salvou a rodada foi esperar Fonoaudiologia Brasil (18:08) e Vagas para Psicólogos Brasil (18:45) liberarem."
     }
   ],
   "grupos_publica_direto": {
