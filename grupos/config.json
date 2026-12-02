@@ -524,6 +524,13 @@
       "link": "https://www.facebook.com/groups/697554643605730/",
       "entrou": "2026-12-01",
       "obs": "25,8 mil, 79 posts/mês, sem regras; publicou direto no 1º post"
+    },
+    {
+      "nome": "Profissão Fonoaudiologo",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/367573263439753/",
+      "entrou": "2026-12-01",
+      "obs": "2,9 mil, 91 posts/mês, sem regras; publica direto (01/12)"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -805,6 +812,12 @@
       "link": "https://www.facebook.com/groups/516686076903854/",
       "entrou": "2026-12-01",
       "obs": "13,4 mil, ~130 posts/dia, mães em geral, regras sem proibição de divulgação"
+    },
+    {
+      "nome": "Mamães",
+      "link": "https://www.facebook.com/groups/996350234440562/",
+      "entrou": "2026-12-01",
+      "obs": "31,6 mil, ~319 posts/dia, mães de primeira viagem/bebês, sem regras"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -1171,6 +1184,10 @@
     {
       "data": "2026-12-01",
       "texto": "20h: grupos já membros e nunca usados também moderam a página (Busque Psicólogos 6 mil, OPORTUNIDADES FONO SP 14,6 mil = pendente). O que segue publicando direto no 1º post: grupo recém-entrado sem regras, de nicho (Psicólogos Clínicos do ABC 697; NEUROCIÊNCIA E COMPORTAMENTO 25,8 mil). Busca \"vagas neuropsicologia\" achou grupo grande de neurociência sem regras."
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "21h: com todos os grupos de profissionais em descanso, as buscas por termo de profissão estão esgotadas (só voltam estudantes/holísticos/já avaliados). 'fonoaudiólogos brasil' ainda achou Profissão Fonoaudiologo (2,9 mil, sem regras) que publicou direto no 1º post. Grupos de pacientes com post há 5+ dias (ex.: Autismo 15,2 mil) seguem publicando direto."
     }
   ],
   "grupos_publica_direto": {
@@ -1232,6 +1249,7 @@
     "Vamos falar sobre Psicologia? /groups/857196994740325/": "prof",
     "Fonoaudiologia Neonatal e Pediátrica /groups/551385978337604/": "prof",
     "Psicólogos Clínicos do ABC /groups/878419040028276/": "prof",
-    "NEUROCIÊNCIA E COMPORTAMENTO /groups/697554643605730/": "prof"
+    "NEUROCIÊNCIA E COMPORTAMENTO /groups/697554643605730/": "prof",
+    "Profissão Fonoaudiologo /groups/367573263439753/": "prof"
   }
 }
