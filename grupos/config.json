@@ -611,6 +611,20 @@
       "categoria": "psicólogos",
       "entrou": "2026-12-02",
       "obs": "6,7 mil, 27 posts/mês, aceita divulgação de eventos"
+    },
+    {
+      "nome": "Vagas Fonoaudiologia Mato-grosso",
+      "categoria": "fonoaudiólogos",
+      "link": "https://www.facebook.com/groups/521811257875111/",
+      "entrou": "2026-12-02",
+      "obs": "1,5 mil, grupo de oportunidades de trabalho, 4 posts/mês"
+    },
+    {
+      "nome": "Psicologia Zona Oeste SP",
+      "categoria": "psicólogos",
+      "link": "https://www.facebook.com/groups/300901510582463/",
+      "entrou": "2026-12-02",
+      "obs": "884, 29 posts/mês; aceita serviços/profissionais; publicou direto no 1º post (02/12 13:46)"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -922,6 +936,12 @@
       "link": "https://www.facebook.com/groups/397776484385679/",
       "entrou": "2026-12-02",
       "obs": "22,7 mil, ~175 posts/dia, sem regras"
+    },
+    {
+      "nome": "AUTISMO ADULTO, O GRUPO INVISÍVEL",
+      "link": "https://www.facebook.com/groups/286888876658482/",
+      "entrou": "2026-12-02",
+      "obs": "12,4 mil, ~36 posts/dia, sem regras escritas"
     }
   ],
   "modelo_texto_pacientes": "Tom acolhedor, sem gancho de medo, sem diagnóstico, sem promessa. Ex.: 'Às vezes o primeiro passo é só conversar com alguém que entende. 💚 Na Conecta Terapias você encontra psicólogos que atendem online, escolhe com calma quem combina com você e começa com um acolhimento gratuito. O valor da sessão é combinado direto com o profissional. Se quiser, comenta TERAPIA ou me chama no privado que eu te mando o link.' Variar sempre o texto.",
@@ -1316,6 +1336,10 @@
     {
       "data": "2026-12-02",
       "texto": "Quase todos os grupos médios de psicólogos (DIVULGA PSICO, Psicologia Clínica - Brasil, Galera PSI, Indicação de Psicólogos Brasileiros, Psicologia Curitiba) seguram posts da página em 'Pendente' por 6+ dias: tratar como não aprovam. Grupos regionais pequenos e ativos sem regras (ex.: Psicólogos da Zona Oeste - RJ) publicam direto na entrada."
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "14h: de novo o padrão 'grupo regional pequeno de psicólogos que aceita serviços' publicou direto no 1º post logo após entrar (Psicologia Zona Oeste SP); grupo gigante de mães geral (Mamae de primeira viagem, 358 mil) também publicou direto, enquanto grupo de nicho TDAH (CONVIVENDO COM TDAH) segurou em pendente. Quando prioridade está em descanso, buscar 'psicologia <bairro/cidade>' e grupos de mães gerais grandes."
     }
   ],
   "grupos_publica_direto": {
@@ -1383,6 +1407,8 @@
     "Mamães (31,6 mil) /groups/996350234440562/": "pac",
     "Grupo de Mães - Troca de experiências. (13,4 mil) /groups/516686076903854/": "pac",
     "Fonoaudiólogos de Santa Catarina (967) /groups/1585400501536857/": "prof",
-    "Psicólogos da Zona Oeste - RJ /groups/1416284971789164/": "prof"
+    "Psicólogos da Zona Oeste - RJ /groups/1416284971789164/": "prof",
+    "Psicologia Zona Oeste SP (884) /groups/300901510582463/": "prof",
+    "Mamae de primeira viagem (358,8 mil) /groups/518567304960705/": "pac"
   }
 }
