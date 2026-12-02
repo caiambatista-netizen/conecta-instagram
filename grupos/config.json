@@ -597,6 +597,13 @@
       "link": "https://www.facebook.com/groups/1585400501536857/",
       "entrou": "2026-12-02",
       "obs": "967, 19 posts/mês, aceita oportunidades de trabalho; publicou direto no 1º post"
+    },
+    {
+      "nome": "Psicólogos da Zona Oeste - RJ",
+      "link": "https://www.facebook.com/groups/1416284971789164/",
+      "categoria": "psicólogos",
+      "entrou": "2026-12-02",
+      "obs": "1,2 mil, 58 posts/mês, sem regras; publica direto"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -1358,6 +1365,7 @@
     "Amigos da Psicologia. /groups/amigosdapsicologia/": "prof",
     "Mamães (31,6 mil) /groups/996350234440562/": "pac",
     "Grupo de Mães - Troca de experiências. (13,4 mil) /groups/516686076903854/": "pac",
-    "Fonoaudiólogos de Santa Catarina (967) /groups/1585400501536857/": "prof"
+    "Fonoaudiólogos de Santa Catarina (967) /groups/1585400501536857/": "prof",
+    "Psicólogos da Zona Oeste - RJ /groups/1416284971789164/": "prof"
   }
 }
