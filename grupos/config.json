@@ -22,7 +22,8 @@
       "comentarios_por_post_26a28": 17.0,
       "comentarios_por_post_26a29": 25.5,
       "comentarios_por_post_27a30": 44.0,
-      "comentarios_por_post_28a01": 23.0
+      "comentarios_por_post_28a01": 23.0,
+      "comentarios_por_post_02a05": 53
     },
     {
       "nome": "Psicopedagogia e psicologia na Educação PNPE",
@@ -67,7 +68,8 @@
       "comentarios_por_post_26a28": 97.0,
       "comentarios_por_post_26a29": 99.0,
       "comentarios_por_post_27a30": 73.5,
-      "comentarios_por_post_28a01": 64.0
+      "comentarios_por_post_28a01": 64.0,
+      "comentarios_por_post_02a05": 43
     },
     {
       "nome": "Vagas para Psicologo SP",
@@ -152,7 +154,8 @@
       "comentarios_por_post_21a24": 17.9,
       "comentarios_por_post_26a29": 5.5,
       "link": "https://www.facebook.com/groups/493613580318913/",
-      "comentarios_por_post_27a30": 13.5
+      "comentarios_por_post_27a30": 13.5,
+      "comentarios_por_post_02a05": 18.5
     },
     {
       "nome": "Neuropsicologia",
@@ -171,7 +174,9 @@
       "nome": "PSICOPEDAGOGIA (10,9 mil)",
       "categoria": "psicopedagogos",
       "link": "https://www.facebook.com/groups/189679194459733/",
-      "obs": "entrou em 25/11; questionário (seguir página de educação pública) não respondido; posts de novos membros passam por análise"
+      "obs": "entrou em 25/11; questionário (seguir página de educação pública) não respondido; posts de novos membros passam por análise",
+      "comentarios_por_post_02a05": 19,
+      "prioridade": true
     },
     {
       "nome": "TERAPIA OCUPACIONAL ❤❤❤ (1,6 mil, 8 posts/dia)",
@@ -359,7 +364,8 @@
       "entrou": "2026-11-30",
       "obs": "39,6 mil, 16 posts/dia, regras só pedem respeito; 1º post pendente",
       "prioridade": true,
-      "comentarios_por_post_28a01": 111.0
+      "comentarios_por_post_28a01": 111.0,
+      "comentarios_por_post_02a05": 69
     },
     {
       "nome": "Psicologia Curitiba e Região",
@@ -371,7 +377,9 @@
       "nome": "Jovens Psicólog@s de Curitiba",
       "categoria": "psicólogos",
       "link": "https://www.facebook.com/groups/749524085088434/",
-      "entrou": "2026-11-30"
+      "entrou": "2026-11-30",
+      "comentarios_por_post_02a05": 14,
+      "prioridade": true
     },
     {
       "nome": "Empregos e Trabalhos para Fonoaudiólogos - RJ",
@@ -653,6 +661,20 @@
       "link": "https://www.facebook.com/groups/249218988553880/",
       "entrou": "2026-12-02",
       "obs": "7,1 mil, 17 posts/mês, regras permitem vagas e divulgação de profissionais; 1º post pendente"
+    },
+    {
+      "nome": "Psicologia Horizontal POA e Região",
+      "categoria": "psicólogos",
+      "link": "https://www.facebook.com/groups/332345106864538/",
+      "entrou": "2026-12-02",
+      "obs": "aprovado na hora (log 02/12)"
+    },
+    {
+      "nome": "INDICA PSICO - CAMPINAS E REGIÃO",
+      "categoria": "psicólogos",
+      "link": "https://www.facebook.com/groups/indicapsicocampinaseregiao/",
+      "entrou": "2026-12-02",
+      "obs": "aprovado na hora (log 02/12)"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -1198,33 +1220,32 @@
     }
   ],
   "textos_campeoes": {
-    "atualizado": "2026-12-01 22h",
-    "obs": "Imitar o formato/ritmo; nunca copiar idêntico. Janela 28/11–01/12.",
+    "atualizado": "2026-12-05 analise diaria",
+    "obs": "Imitar o formato/ritmo; nunca copiar idêntico. Janela 02–05/12. Todos VAGA + Comenta QUERO.",
     "profissionais": [
       {
-        "grupo": "Vagas para Psicólogos Brasil",
-        "comentarios": 119,
-        "visualizacoes": 2721,
-        "data": "2026-11-28",
-        "inicio": "VAGA: psicólogos(as) que atendem online 💚 A Conecta Terapias está ampliando sua rede de profissionais para aproximar pessoas que procuram atendimento psicológico online de psicólogos compatíveis. Temos recebido procura de pessoas que querem começar terapia, mas muitas ainda não sabem por onde iniciar. Queremos contar com mais profissionais para que cada pessoa encontre alguém alinhado à sua necessidade."
+        "grupo": "PSICANÁLISE FREUD EXPLICA",
+        "comentarios": 69,
+        "visualizacoes": 2054,
+        "data": "2026-12-03",
+        "inicio": "VAGA: psicanalistas que atendem online 💚 Há adultos que aceitam mais uma tarefa mesmo quando já estão no limite. Quando conseguem dizer não, passam o resto do dia se perguntando se decepcionaram alguém e buscam um espaço de escuta para entender por que esse padrão se repete."
       },
       {
-        "grupo": "PSICANÁLISE FREUD EXPLICA",
-        "comentarios": 111,
-        "visualizacoes": 2082,
-        "data": "2026-12-01",
-        "horas": "~10h no ar",
-        "inicio": "VAGA: psicanalistas e psicólogos(as) que atendem online 💚 Tem chegado muita gente na Conecta Terapias procurando um espaço de escuta de verdade: adultos com uma ansiedade que não passa, questões de relacionamento, luto, aquela sensação de vazio que ninguém consegue nomear. Muitos nunca fizeram terapia e não sabem com quem começar."
+        "grupo": "Neuropsicopedagogia",
+        "comentarios": 53,
+        "visualizacoes": 1952,
+        "data": "2026-12-03",
+        "inicio": "VAGA: neuropsicopedagogas e neuropsicopedagogos que atendem online 💚 Na hora de contar uma história, a criança lembra de cada detalhe. Quando precisa escrever a mesma história no caderno, não sabe por onde começar nem como colocar as ideias em ordem, e a família procura apoio."
       }
     ],
     "pacientes": [
       {
-        "grupo": "Autismo em mulheres adultas",
+        "grupo": "AUTISMO ADULTO, O GRUPO INVISÍVEL",
         "comentarios": 0,
-        "visualizacoes": 60,
-        "data": "2026-11-30",
-        "obs": "0 comentários em todos os posts de pacientes 28/11–01/12; escolhido pelo alcance",
-        "inicio": "Muita mulher só começa a entender a própria história depois dos 30, 40 anos. E aí vem outra pergunta: com quem eu converso sobre isso agora? 💚 Nem todo profissional tem experiência com neurodivergência em mulheres adultas, e procurar alguém que entenda sem você precisar explicar tudo do zero cansa."
+        "visualizacoes": 26,
+        "data": "2026-12-03",
+        "obs": "0 comentários em todos os posts de pacientes 02–05/12; escolhido pelo alcance",
+        "inicio": "Se procurar atendimento online parece complicado… (texto PAC-dica de 03/12; 0 comentários, 26 vis.)"
       }
     ]
   },
@@ -1392,6 +1413,10 @@
     {
       "data": "2026-12-02",
       "texto": "Descanso de grupo prioridade deve contar da data em que o post APARECEU (aprovação), não da criação: FREUD EXPLICA criado 30/11 mas publicado 01/12 11:59 (libera 03/12 ~12h). Grupos regionais recém-entrados (Recife, Goiânia) caíram em pendente no 1º post; o que salvou a rodada foi esperar Fonoaudiologia Brasil (18:08) e Vagas para Psicólogos Brasil (18:45) liberarem."
+    },
+    {
+      "data": "2026-12-05",
+      "texto": "Desde 04/12 ~10h os posts de profissionais trocaram o formato VAGA + \"Comente QUERO\" por \"Convite/Oportunidade… pode chamar a Conecta Terapias no Messenger\" (citando assinatura). Resultado: 03/12 VAGA+QUERO = 8 posts, 159 comentários (19,9/post); 04–05/12 Convite/Oportunidade = 0–2 comentários por post, inclusive em campeões (T.O. Saúde Funcional 0; Vagas Psico/Fono/T.O. 0 em 166 vis.). Sem palavra-chave a automação de comentário não dispara. VOLTAR para VAGA + Comenta QUERO; se o Messenger direto trouxe leads, medir no inbox antes de decidir."
     }
   ],
   "grupos_publica_direto": {

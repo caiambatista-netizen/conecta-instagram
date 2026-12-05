@@ -1,25 +1,27 @@
-# Análise diária — 01/12/2026 (22h)
+# Análise diária — 05/12/2026
 
-Fonte: Biblioteca de Conteúdo (01/12 completo, lido por data crescente + decrescente; 28–30/11 pelos posts com comentários). A tabela só carrega ~16 linhas por filtro, então 30/11 tem visualizações parciais. "Pendente" = aguardando aprovação (não é grupo morto). Posts de hoje têm 0–13h no ar.
+Fonte: Biblioteca de Conteúdo 02–05/12. A tabela agora só carrega 6 linhas por filtro (rolar não traz mais), então li por data crescente, decrescente e por comentários: os números são parciais (mínimos), mas os posts com mais comentários estão todos aí. O log.md para em 02/12 20:12: os posts de 03–05/12 não foram registrados no log.
 
-| Dia | Público | Posts | Pendentes | Visualizações | Comentários | Coment./post |
+| Dia | Público | Posts lidos | Pendentes | Visualizações | Comentários | Coment./post |
 |---|---|---|---|---|---|---|
-| 01/12 | prof. | 28 | 4 (+2 com 0 visualizações) | 4.199 | 156 | 5,6 (7,1 nos aprovados) |
-| 01/12 | pac. | 8 | 1 | 24 | 0 | 0 |
-| 30/11 | prof. | 15 | 7 | ≥4.615 | 124 (era 70 às 22h de ontem) | 8,3 |
-| 30/11 | pac. | 13 | 0 | 83 | 0 | 0 |
-| 29/11 | prof. | 12 | 2 | 3.588 | 77 | 6,4 |
-| 28/11 | prof. | 15 | 0 | 4.237 | 135 | 9,0 |
+| 05/12 (até ~13h30) | prof. | 8 | 1 | 506 | 1 | 0,1 |
+| 05/12 | pac. | 5 | 1 | 37 | 0 | 0 |
+| 04/12 | prof. | 6 | 1 | 719 | 4 | 0,7 |
+| 04/12 | pac. | 1 | 0 | 11 | 0 | 0 |
+| 03/12 | prof. | 8 | 0 | 7.117 | 159 | 19,9 |
+| 03/12 | pac. | 5 | 0 | 95 | 0 | 0 |
+| 02/12 | prof. | 12 (log) | 5 | ≥3.636 | ≥82 | ≥6,8 |
+| 02/12 | pac. | 3 (log) | 1 | – | 0 | 0 |
 
-Respostas a pedidos de indicação (pacientes): 14 buscas hoje, 0 pedidos reais encontrados.
+Respostas a pedidos de indicação: nenhuma registrada desde 02/12 (4 buscas naquele dia, 0 pedidos reais).
 
-**Top grupos (28/11–01/12):** Vagas para Psicólogos Brasil 183 (2 posts) · PSICANÁLISE FREUD EXPLICA 111 (1º post, hoje) · Neuropsicopedagogia 67 (2 posts; 23 hoje) · Psicopedagogia Clínica 23 · Vagas Psico/Fono/T.O. 21 · T.O. Saúde Funcional 21 · Psicologia e RH 12 · Psicopedagogia Brasil 12 · Loja do Psicopedagogo 10 (1º post, hoje).
+**Top grupos (02–05/12):** PSICANÁLISE FREUD EXPLICA 69 · Neuropsicopedagogia 53 · Vagas para Psicólogos Brasil 43 · Vagas Psico/Fono/T.O. 37 (2 posts) · PSICOPEDAGOGIA (10,9 mil) 19 · Jovens Psicólog@s de Curitiba 14 · Psicopedagogia Clínica 3 · FONOAUDIOLOGIA Brasil/Goiás/DF 2.
 
-**Melhor texto de hoje:** "VAGA: psicanalistas e psicólogos(as) que atendem online 💚 Tem chegado muita gente na Conecta Terapias procurando um espaço de escuta de verdade: adultos com uma ansiedade que não passa, questões de relacionamento, luto, aquela sensação de vazio…" em PSICANÁLISE FREUD EXPLICA (11:59): 111 comentários, 2.082 visualizações.
-
-**Config:** prioridade para PSICANÁLISE FREUD EXPLICA, Loja do Psicopedagogo, T.O. Saúde Funcional, Psicopedagogia Brasil (Psicologia e RH, Neuropsicopedagogia e Vagas Psicólogos mantidas). "Derepente mãe de autista.!" pausado (2 aprovados, 0 coment.). Entraram na lista: Amigos da Psicologia., GRUPO DE MAMÃES ♡, Mamães de prematuros, mães atípicas (2,2 mil) e Psicologia e PsicAnalise_SP (sem caixa de post). textos_campeoes atualizado.
+**Melhor texto:** "VAGA: psicanalistas que atendem online 💚 Há adultos que aceitam mais uma tarefa mesmo quando já estão no limite…" (FREUD EXPLICA, 03/12 18:30): 69 comentários, 2.054 visualizações.
 
 ## 3 aprendizados
-1. **Psicanálise é um nicho novo forte.** O VAGA aberto para "psicanalistas e psicólogos" com demandas de adulto (ansiedade, relacionamento, luto, vazio) e "muitos nunca fizeram terapia" deu 111 comentários no 1º post. Buscar mais grupos grandes de psicanálise que não proíbam divulgação.
-2. **Volume alto, retorno concentrado.** 28 posts de profissionais, mas 150 dos 156 comentários vieram de 5 grupos grandes/campeões. Os 12 posts em grupos de aquecimento ficaram em 0–107 visualizações e 0–2 comentários. Amanhã: priorizar campeões descansados (Vagas Psicólogos Brasil e Vagas Psico/Fono/T.O. a partir de ~18h45) e grupos grandes de psicanálise/psicopedagogia, em vez de muitos grupos novos pequenos.
-3. **Pacientes seguem em 0 comentários** (8 posts, 24 visualizações; 14 buscas por pedidos de indicação sem achar nenhum). "Autismo (15,2 mil)" recebeu post mesmo estando pausado: a rodada precisa checar grupos_pausados.
+1. **A troca de CTA derrubou os comentários.** Até 03/12: "VAGA + Comente QUERO" = 19,9 coment./post. Desde 04/12 ~10h os posts viraram "Convite/Oportunidade… pode chamar a Conecta Terapias no Messenger" (citando assinatura): 0–2 comentários por post, até em campeões (T.O. Saúde Funcional 0; Vagas Psico/Fono/T.O. 0 com 166 visualizações). Sem palavra-chave, a automação de comentário não dispara. Voltar para VAGA + QUERO (a não ser que o inbox mostre que o Messenger direto trouxe leads).
+2. **Os campeões continuam respondendo ao VAGA:** FREUD, Neuropsicopedagogia e Vagas Psicólogos deram 43–69 cada. Jovens Psicólog@s de Curitiba (14) e PSICOPEDAGOGIA 10,9 mil (19) viraram prioridade.
+3. **Pacientes seguem em 0 comentários** (11 posts lidos, 3–28 visualizações cada). Os posts "dica + me chama no privado" não geram resposta pública; avaliar medir pelo inbox ou reduzir o volume de pacientes.
+
+**Config:** prioridade para PSICOPEDAGOGIA (10,9 mil) e Jovens Psicólog@s de Curitiba; entraram Psicologia Horizontal POA e INDICA PSICO Campinas (aprovados em 02/12); textos_campeoes e aprendizados atualizados. Nenhum grupo pausado (não deu para confirmar ≥2 posts aprovados com 0 comentários com a tabela limitada).
