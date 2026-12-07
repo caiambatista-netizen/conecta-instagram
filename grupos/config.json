@@ -23,7 +23,8 @@
       "comentarios_por_post_26a29": 25.5,
       "comentarios_por_post_27a30": 44.0,
       "comentarios_por_post_28a01": 23.0,
-      "comentarios_por_post_02a05": 53
+      "comentarios_por_post_02a05": 53,
+      "comentarios_por_post_03a06": 30.5
     },
     {
       "nome": "Psicopedagogia e psicologia na Educação PNPE",
@@ -109,7 +110,8 @@
       "link": "https://www.facebook.com/groups/444665502277354/",
       "comentarios_por_post_27a30": 5.0,
       "prioridade": true,
-      "comentarios_por_post_28a01": 21.0
+      "comentarios_por_post_28a01": 21.0,
+      "comentarios_por_post_03a06": 0.0
     },
     {
       "nome": "PSICOPEDAGOGIA & APRENDIZAGEM",
@@ -124,7 +126,8 @@
       "prioridade": true,
       "comentarios_por_post_26a28": 15.0,
       "comentarios_por_post_26a29": 17.0,
-      "comentarios_por_post_27a30": 9.0
+      "comentarios_por_post_27a30": 9.0,
+      "comentarios_por_post_03a06": 0.0
     },
     {
       "nome": "Monte sua clínica - Psicólogo online",
@@ -155,7 +158,8 @@
       "comentarios_por_post_26a29": 5.5,
       "link": "https://www.facebook.com/groups/493613580318913/",
       "comentarios_por_post_27a30": 13.5,
-      "comentarios_por_post_02a05": 18.5
+      "comentarios_por_post_02a05": 18.5,
+      "comentarios_por_post_03a06": 0.67
     },
     {
       "nome": "Neuropsicologia",
@@ -176,7 +180,8 @@
       "link": "https://www.facebook.com/groups/189679194459733/",
       "obs": "entrou em 25/11; questionário (seguir página de educação pública) não respondido; posts de novos membros passam por análise",
       "comentarios_por_post_02a05": 19,
-      "prioridade": true
+      "prioridade": true,
+      "comentarios_por_post_03a06": 12.0
     },
     {
       "nome": "TERAPIA OCUPACIONAL ❤❤❤ (1,6 mil, 8 posts/dia)",
@@ -325,7 +330,8 @@
       "categoria": "psicólogos",
       "link": "https://www.facebook.com/groups/psicologiadabahia/",
       "entrou": "2026-11-29",
-      "obs": "2,2 mil, 16 posts/mês, sem regras; publica direto (29/11)"
+      "obs": "2,2 mil, 16 posts/mês, sem regras; publica direto (29/11)",
+      "comentarios_por_post_03a06": 0.0
     },
     {
       "nome": "FONOAUDIÓLOGOS, COM ORGULHO!",
@@ -365,7 +371,8 @@
       "obs": "39,6 mil, 16 posts/dia, regras só pedem respeito; 1º post pendente",
       "prioridade": true,
       "comentarios_por_post_28a01": 111.0,
-      "comentarios_por_post_02a05": 69
+      "comentarios_por_post_02a05": 69,
+      "comentarios_por_post_03a06": 39.5
     },
     {
       "nome": "Psicologia Curitiba e Região",
@@ -379,7 +386,8 @@
       "link": "https://www.facebook.com/groups/749524085088434/",
       "entrou": "2026-11-30",
       "comentarios_por_post_02a05": 14,
-      "prioridade": true
+      "prioridade": true,
+      "comentarios_por_post_03a06": 18.0
     },
     {
       "nome": "Empregos e Trabalhos para Fonoaudiólogos - RJ",
@@ -419,10 +427,11 @@
       "categoria": "psicólogos",
       "link": "https://www.facebook.com/groups/241068462955439/",
       "entrou": "2026-11-30",
-      "prioridade": true,
+      "prioridade": false,
       "comentarios_por_post_27a30": 10.0,
       "obs": "24,7 mil, 305 posts/mês, sem regras; 1º post (30/11 11:47) publicado direto = 10 coment., 359 visualizações",
-      "comentarios_por_post_28a01": 12.0
+      "comentarios_por_post_28a01": 12.0,
+      "comentarios_por_post_03a06": 0.0
     },
     {
       "nome": "Análise do comportamento_Dicas e oportunidades",
@@ -462,7 +471,8 @@
       "nome": "** PSICOPEDAGOGIA **",
       "link": "https://www.facebook.com/groups/508758759165906/",
       "entrou": "2026-12-01",
-      "obs": "1,4 mil, 33 posts/mês, sem regras"
+      "obs": "1,4 mil, 33 posts/mês, sem regras",
+      "comentarios_por_post_03a06": 2.0
     },
     {
       "nome": "Associação Profissional dos Fonoaudiólogos do DF",
@@ -667,7 +677,8 @@
       "categoria": "psicólogos",
       "link": "https://www.facebook.com/groups/332345106864538/",
       "entrou": "2026-12-02",
-      "obs": "aprovado na hora (log 02/12)"
+      "obs": "aprovado na hora (log 02/12)",
+      "comentarios_por_post_03a06": 0.0
     },
     {
       "nome": "INDICA PSICO - CAMPINAS E REGIÃO",
@@ -1217,23 +1228,53 @@
       "nome": "Derepente mãe de autista.!",
       "motivo": "2 posts aprovados (29/11 e 01/12), 37 visualizações, 0 comentários",
       "desde": "2026-12-01"
+    },
+    {
+      "nome": "Psicologia e RH",
+      "motivo": "2 posts aprovados (04/12 VAGA 266 vis. e 06/12 131 vis.), 0 comentários",
+      "desde": "2026-12-07"
+    },
+    {
+      "nome": "Psicologia Horizontal POA e Região",
+      "motivo": "2 posts aprovados (03/12 VAGA 72 vis. e 06/12 69 vis.), 0 comentários",
+      "desde": "2026-12-07"
+    },
+    {
+      "nome": "PSICÓLOGOS DA BAHIA",
+      "motivo": "2 posts aprovados (03/12 VAGA 80 vis. e 06/12 32 vis.), 0 comentários",
+      "desde": "2026-12-07"
+    },
+    {
+      "nome": "Bem estar físico, mental e social = Sáude",
+      "motivo": "2 posts aprovados (03/12 VAGA 28 vis. e 06/12 23 vis.), 0 comentários",
+      "desde": "2026-12-07"
+    },
+    {
+      "nome": "AUTISMO ADULTO, O GRUPO INVISÍVEL",
+      "motivo": "pacientes: 2 posts aprovados (03/12 27 vis. e 06/12 12 vis.), 0 comentários",
+      "desde": "2026-12-07"
+    },
+    {
+      "nome": "TEA/TDAH adulto. Sua experiência é valorizada",
+      "motivo": "pacientes: 2 posts aprovados (03/12 15 vis. e 06/12 12 vis.), 0 comentários",
+      "desde": "2026-12-07"
     }
   ],
   "textos_campeoes": {
-    "atualizado": "2026-12-05 analise diaria",
-    "obs": "Imitar o formato/ritmo; nunca copiar idêntico. Janela 02–05/12. Todos VAGA + Comenta QUERO.",
+    "atualizado": "2026-12-07 analise diaria",
+    "obs": "Imitar o formato/ritmo; nunca copiar idêntico. Janela 03–06/12: só VAGA + Comenta QUERO gerou comentários (15,2/post); variantes com CTA \"chame no Messenger\" ficaram em 0–0,6/post.",
     "profissionais": [
       {
         "grupo": "PSICANÁLISE FREUD EXPLICA",
-        "comentarios": 69,
-        "visualizacoes": 2054,
+        "comentarios": 75,
+        "visualizacoes": 2498,
         "data": "2026-12-03",
         "inicio": "VAGA: psicanalistas que atendem online 💚 Há adultos que aceitam mais uma tarefa mesmo quando já estão no limite. Quando conseguem dizer não, passam o resto do dia se perguntando se decepcionaram alguém e buscam um espaço de escuta para entender por que esse padrão se repete."
       },
       {
         "grupo": "Neuropsicopedagogia",
-        "comentarios": 53,
-        "visualizacoes": 1952,
+        "comentarios": 61,
+        "visualizacoes": 2244,
         "data": "2026-12-03",
         "inicio": "VAGA: neuropsicopedagogas e neuropsicopedagogos que atendem online 💚 Na hora de contar uma história, a criança lembra de cada detalhe. Quando precisa escrever a mesma história no caderno, não sabe por onde começar nem como colocar as ideias em ordem, e a família procura apoio."
       }
@@ -1244,7 +1285,7 @@
         "comentarios": 0,
         "visualizacoes": 26,
         "data": "2026-12-03",
-        "obs": "0 comentários em todos os posts de pacientes 02–05/12; escolhido pelo alcance",
+        "obs": "0 comentários em todos os 49 posts de pacientes 03–06/12; mantido pelo alcance",
         "inicio": "Se procurar atendimento online parece complicado… (texto PAC-dica de 03/12; 0 comentários, 26 vis.)"
       }
     ]
@@ -1417,6 +1458,14 @@
     {
       "data": "2026-12-05",
       "texto": "Desde 04/12 ~10h os posts de profissionais trocaram o formato VAGA + \"Comente QUERO\" por \"Convite/Oportunidade… pode chamar a Conecta Terapias no Messenger\" (citando assinatura). Resultado: 03/12 VAGA+QUERO = 8 posts, 159 comentários (19,9/post); 04–05/12 Convite/Oportunidade = 0–2 comentários por post, inclusive em campeões (T.O. Saúde Funcional 0; Vagas Psico/Fono/T.O. 0 em 166 vis.). Sem palavra-chave a automação de comentário não dispara. VOLTAR para VAGA + Comenta QUERO; se o Messenger direto trouxe leads, medir no inbox antes de decidir."
+    },
+    {
+      "data": "2026-12-07",
+      "texto": "03–06/12 (88 posts de profissionais): VAGA + Comenta QUERO = 12 posts, 182 comentários (15,2/post). Convite/Oportunidade/VAGA NA REDE com 'chame a Conecta no Messenger' = 51 posts, 21 comentários (0,4/post), mesmo nos campeões (Neuropsicopedagogia 512 vis. e 0 coment.; PSICOPEDAGOGIA 172 vis. e 0). 'Você estudou... #AgendaCheia' compartilhado em 5 grupos: 29 vis., 0. Em 06/12 foram 27 posts de profissionais e só 2 comentários. Voltar para VAGA + 'Comenta QUERO' é a prioridade nº 1. Psicopedagogos e T.O. Saúde Funcional ficaram com 0 em 2 posts, mas só com CTA Messenger: não pausei, testar com QUERO antes."
+    },
+    {
+      "data": "2026-12-07",
+      "texto": "Pacientes: 49 posts 03–06/12, 0 comentários, 3–46 visualizações cada (o compartilhamento 'Ansiedade não é pensar demais' em 5 grupos internacionais/de psicologia rendeu 1–12 vis.). Grupos estrangeiros (Moldova, Portugal, espanhol) não servem: público fora do Brasil."
     }
   ],
   "grupos_publica_direto": {
