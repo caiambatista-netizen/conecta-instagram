@@ -1,31 +1,29 @@
-# Análise diária — 13/12/2026 (rodada das 22h de 12/12, rodou com atraso em 13/12 12h)
+# Análise diária — 18/12/2026 (22h; dados lidos às 20h de Brasília)
 
-Fonte: Biblioteca de Conteúdo 07–13/12 lida em janelas (a tabela para de carregar em ~60 linhas: 09/12 a partir de 01h31; 07–08/12 não lidos). 13/12 = só a madrugada (até 03h). O log.md segue parado em 02/12: nenhum post de 03–13/12 foi registrado, então formato e público vieram do texto e do CTA.
+Fonte: Biblioteca de Conteúdo 15–18/12, lida em janelas de 1 dia (a tabela para em ~60 linhas). 15/12 começa às 05h (madrugada não lida); 18/12 vai até 19h35. Públicos separados pelo CTA ("Messenger" = profissionais, "privado" = pacientes). O log.md segue parado em 02/12.
 
 | Dia | Público | Posts | Pendentes | Visualizações | Comentários | Coment./post |
 |---|---|---|---|---|---|---|
-| 13/12 (madrugada) | prof. | 3 | 0 | 89 | 0 | 0 |
-| 13/12 (madrugada) | pac. | 2 | 0 | 30 | 0 | 0 |
-| 12/12 | prof. | 31 | 3 | 1.423 | 2 | 0,06 |
-| 12/12 | pac. | 14 | 0 | 162 | 0 | 0 |
-| 11/12 | prof. | 16 | 0 | 1.482 | 0 | 0 |
-| 11/12 | pac. | 8 | 0 | 198 | 0 | 0 |
-| 10/12 | prof. | 23 | 3 | 1.492 | 10 | 0,4 |
-| 10/12 | pac. | 7 | 0 | 138 | 0 | 0 |
-| 09/12 | prof. | 27 | 3 | 3.768 | 27 | 1,0 |
-| 09/12 | pac. | 12 | 0 | 192 | 0 | 0 |
+| 18/12 (até 19h35) | prof. | 21 | 1 | 499 | 0 | 0 |
+| 18/12 (até 19h35) | pac. | 11 | 0 | 80 | 0 | 0 |
+| 17/12 | prof. | 31 | 2 | 2.303 | 0 | 0 |
+| 17/12 | pac. | 15 | 0 | 218 | 0 | 0 |
+| 16/12 | prof. | 27 | 2 | 2.249 | 8 | 0,3 |
+| 16/12 | pac. | 13 | 0 | 365 | 0 | 0 |
+| 15/12 (desde 05h) | prof. | 22 | 0 | 3.250 | 14 | 0,6 |
+| 15/12 (desde 05h) | pac. | 10 | 0 | 181 | 0 | 0 |
 
-**Por formato (profissionais):** "VAGA NA REDE… chame no Messenger" (madrugada de 09/12, 10 posts) → 21 comentários (2,1/post) · pergunta ao profissional + "Mande QUERO no Messenger" (09/12 10h → 13/12, ~85 posts) → 18 comentários (0,2/post). Referência: VAGA + "Comenta QUERO" de 03/12 = 15,2/post.
+**Por formato:** 100% dos posts de profissionais terminam em "Me manda QUERO no Messenger" (101 posts → 22 comentários, 0,2/post); pacientes em "me chama no privado" (49 posts → 0). Referência: VAGA + "Comenta QUERO" de 03/12 = 15,2/post.
 
-**Top grupos (10–13/12):** FONOAUDIOLOGIA - Brasil, Goiás, DF 6 · Psicologia - Sorocaba 2 · Indicação de Psicólogos(as) ABCD - SP 2 · Psicopedagogas Iniciantes Curitiba 2 · resto 0 (maior alcance sem comentário: Vagas para Psicólogos Brasil 346 vis., Fonoaudiologia 234, PSICOLOGIA - Rede 214, Vagas Psico/Fono/T.O. 209).
+**Top grupos (15–18/12):** Neuropsicopedagogia 8 (+0 em 17/12, 477 vis.) · Amigos da Psicanálise 6 · Indicação de Psicólogos(as) Zona Oeste - SP 4 · neuropsicopedagogia 2 · Oportunidades na área de Fonoaudiologia 2. Maior alcance sem comentário: PSICOLOGIA - Rede 586, PSICANÁLISE FREUD EXPLICA 430, Serviço Social 313, Vagas para Psicólogos Brasil 293/257.
 
-**Melhor texto:** "O adulto grava um áudio, apaga e tenta de novo porque perde o fio…" (FONOAUDIOLOGIA - Brasil, Goiás, DF, 10/12): 6 comentários, 172 vis. Pacientes: 43 posts em 09–13/12, 0 comentários; mais visto "Quando alguém interrompe uma tarefa…" (Nós somos... TDAH, 86 vis.).
+**Melhor texto:** "Pra quem atende adultos em neuropsicopedagogia: por onde você começaria com alguém que acompanha o treinamento no trabalho, mas… troca a ordem das etapas…" (Neuropsicopedagogia, 15/12): 8 comentários, 685 vis. Pacientes: 0 comentários; mais visto AUTISMO ADULTO, O GRUPO INVISÍVEL (114 vis.).
 
 Respostas a pedidos de indicação: nenhuma registrada desde 02/12.
 
 ## 3 aprendizados
-1. **Pedir mensagem no Messenger zera os comentários (de novo).** Desde 09/12 10h os posts de profissionais trocaram o título VAGA e o "Comenta QUERO" por "Mande QUERO no Messenger": 11/12 teve 0 comentários em 16 posts. A automação de palavra-chave só dispara com comentário. Voltar já para VAGA + "Comenta QUERO".
-2. **A rotina que publica ignora a lista de pausados e o log.** Psicologia e RH, POA, BAHIA, AUTISMO ADULTO e TEA/TDAH adulto seguem recebendo posts; há posts de 00h às 05h; nada vai para o log.md desde 02/12. Precisa ser corrigido na própria rotina de posts.
-3. **Pacientes continuam em 0** (43 posts, 3–86 vis.). "Me chama no privado" sem pedir comentário não gera nada visível. Testar "Comenta TERAPIA" em 2–3 grupos grandes de mães atípicas antes de manter o volume.
+1. **O CTA do Messenger continua derrubando tudo.** 17 e 18/12 tiveram 0 comentários em 52 posts de profissionais, mesmo com 477 vis. em Neuropsicopedagogia e 293 em Vagas para Psicólogos. A volta para VAGA + "Comenta QUERO" pedida em 13/12 não foi aplicada na rotina de posts.
+2. **Grupos pausados seguem recebendo posts.** 17 grupos da lista de pausados tiveram posts em 15–18/12 (ex.: Psicologia e RH, AUTOESTIMA, Psicologia BH, PSICÓLOGOS DA BAHIA, AUTISMO ADULTO). A rotina de posts não lê o config.json.
+3. **Pacientes: 49 posts, 0 comentários, 2–114 vis.** Sem pedir comentário ("Comenta TERAPIA") não há o que medir.
 
-**Config:** +13 pausados (≥2 posts aprovados 09–13/12, 0 comentários): Mãe Solo❤, Oportunidades na área de Fonoaudiologia, Psicólogos da Zona Oeste - RJ, Psicologia Zona Oeste SP, Inteligência Emocional, Psicanálise Bem-Estar, FONOAUDIOLOGOS, AMIGOS DA PSICOPEDAGOGIA, FONOAUDIOLOGIA E TERAPIA OCUPACIONAL, AUTOESTIMA, autoestima e autocuidado, Psicologia BH - Eventos & Cursos, Fonoaudiólogos de Santa Catarina. Em observação (prioridade, 0 só com CTA Messenger): Fonoaudiologia, Vagas Psico/Fono/T.O., Psicopedagogia Clínica. Nenhum grupo com ≥10 coment./post. Nenhuma entrada nova no log.
+**Config:** +10 pausados (≥2 aprovados 15–18/12, 0 comentários): Maternidade!, Indicação de Psicólogos(as) ABCD - SP, Cuidando da Mente, Mães solo, Vivências Autísticas, Fonoaudiologos do Pará, Mamães, FONOS DO BRASIL, procuro psicólogo (presencial e online), Psicanálise. Em observação (prioridade ou já comentaram com VAGA+QUERO): Fonoaudiologia!!, Psicopedagogia Brasil, Psicopedagogos, T.O. Saúde Funcional, Vagas para Psicólogos Brasil, Assistentes Sociais, Vagas Psico/Fono/T.O. Nenhum grupo com ≥10 coment./post. Nenhuma entrada nova no log.
