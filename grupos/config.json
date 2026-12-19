@@ -1373,32 +1373,80 @@
       "nome": "Psicanálise",
       "motivo": "≥2 posts aprovados (15–18/12) e 0 comentários",
       "desde": "2026-12-18"
+    },
+    {
+      "nome": "Profissão Fonoaudiologo",
+      "motivo": "≥2 posts aprovados (16–19/12) e 0 comentários",
+      "desde": "2026-12-19"
+    },
+    {
+      "nome": "Psicólogos Clínicos do ABC",
+      "motivo": "≥2 posts aprovados (16–19/12) e 0 comentários",
+      "desde": "2026-12-19"
+    },
+    {
+      "nome": "Rede de Psicologia",
+      "motivo": "≥2 posts aprovados (16–19/12) e 0 comentários",
+      "desde": "2026-12-19"
+    },
+    {
+      "nome": "Psicologia e Psiquiatria - Debates",
+      "motivo": "≥2 posts aprovados (16–19/12) e 0 comentários",
+      "desde": "2026-12-19"
+    },
+    {
+      "nome": "Oportunidades em Serviço Social, Psicologia e Fonoaudiologia",
+      "motivo": "≥2 posts aprovados (16–19/12) e 0 comentários",
+      "desde": "2026-12-19"
+    },
+    {
+      "nome": "Autoestima - Nossa força Interior",
+      "motivo": "≥2 posts aprovados (16–19/12) e 0 comentários",
+      "desde": "2026-12-19"
+    },
+    {
+      "nome": "Ateliê de Psicanálise",
+      "motivo": "≥2 posts aprovados (16–19/12) e 0 comentários",
+      "desde": "2026-12-19"
+    },
+    {
+      "nome": "Fisioterapia e Terapia Ocupacional Macapá",
+      "motivo": "≥2 posts aprovados (16–19/12) e 0 comentários",
+      "desde": "2026-12-19"
+    },
+    {
+      "nome": "Saúde e Bem Estar",
+      "motivo": "≥2 posts aprovados (16–19/12) e 0 comentários",
+      "desde": "2026-12-19"
     }
   ],
   "textos_campeoes": {
-    "atualizado": "2026-12-18 analise diaria",
-    "obs": "Imitar formato/ritmo, nunca copiar. 15–18/12: 150 posts, 22 comentários, todos com CTA 'Me manda QUERO no Messenger'; a referência real segue VAGA + 'Comenta QUERO' de 03/12 (15,2/post). Trocar o fim pelo 'Comenta QUERO' aqui embaixo.",
+    "atualizado": "2026-12-19 analise diaria",
+    "obs": "Imitar formato/ritmo, nunca copiar. 16–19/12: 163 posts, 8 comentários (todos em 16/12); 17–19/12 = 124 posts e 0 comentários. Todos terminam em 'chamar no Messenger' / 'me chama no privado'. Referência real segue VAGA + 'Comenta QUERO' (03/12: 15,2/post): trocar o fim por 'Comenta QUERO'.",
     "profissionais": [
-      {
-        "grupo": "Neuropsicopedagogia",
-        "comentarios": 8,
-        "visualizacoes": 685,
-        "data": "2026-12-15",
-        "inicio": "Pra quem atende adultos em neuropsicopedagogia: por onde você começaria com alguém que acompanha o treinamento no trabalho, mas, quando vai fazer a tarefa sozinho, troca a ordem das etapas e precisa começar de novo? Entender onde a sequência se perde pode ajudar mais do que só repetir a explicação. Na Conecta Terapias, neuropsicopedagogos que atendem online podem integrar a rede por assinatura, sem comissão."
-      },
       {
         "grupo": "Amigos da Psicanálise",
         "comentarios": 6,
-        "visualizacoes": 354,
+        "visualizacoes": 368,
         "data": "2026-12-16",
         "inicio": "Pra quem atende adultos em psicanálise: o que muda na escuta quando alguém começa a sessão contando o que todo mundo precisa dela, mas trava na hora de dizer o que ela mesma quer? Às vezes, reparar em quem aparece primeiro na frase já abre espaço pra uma conversa diferente. A Conecta Terapias reúne profissionais que atendem online."
+      },
+      {
+        "grupo": "Oportunidades na área de Fonoaudiologia",
+        "comentarios": 2,
+        "visualizacoes": 306,
+        "data": "2026-12-16",
+        "inicio": "Fonos que atendem adultos online: o que vocês gostariam que soubesse alguém que ensaia o próprio nome antes de se apresentar, porque costuma travar logo na primeira sílaba? Muita gente nem sabe que pode começar levando só esse exemplo pra uma conversa com uma fono. Na Conecta Terapias, profissionais brasileiros atendem online."
       }
     ],
     "pacientes": [
       {
-        "grupo": "—",
+        "grupo": "TERAPIAS ON LINE OU PRESENCIAIS (PRECISO DE AJUDA )",
         "comentarios": 0,
-        "obs": "Nenhum post de pacientes com comentário em 15–18/12 (49 posts, CTA 'me chama no privado'). Mais visto: AUTISMO ADULTO, O GRUPO INVISÍVEL 16/12 (114 vis.) e Inteligência Emocional e Qualidade de Vida 16/12 (85 vis.). Testar 'Comenta TERAPIA'."
+        "visualizacoes": 87,
+        "data": "2026-12-19",
+        "obs": "Nenhum post de pacientes com comentário em 16–19/12 (56 posts). Usado o mais visto da semana atual.",
+        "inicio": "Se você tá procurando terapia online pra você e não sabe se dá pra manter o mesmo horário toda semana, vale perguntar antes de marcar: “Se minha escala mudar, dá pra combinar outro dia? Com quanto tempo eu preciso avisar?” É mais fácil decidir quando o combinado já cabe na sua rotina."
       }
     ]
   },
@@ -1594,6 +1642,10 @@
     {
       "data": "2026-12-18",
       "texto": "Em observação (≥2 aprovados e 0 comentários em 15–18/12, mas prioridade ou já comentaram com VAGA+QUERO; não pausados até testar com 'Comenta QUERO'): Fonoaudiologia!!, Psicopedagogia Brasil, Psicopedagogos, Terapia Ocupacional - Saúde Funcional, Vagas para Psicólogos Brasil, Assistentes Sociais, Vagas Psicologia, Fonoaudiologia, T.O., Psicopedagogia e Fisioterapia.."
+    },
+    {
+      "data": "2026-12-19",
+      "texto": "17–19/12: 124 posts (81 profissionais + 43 pacientes), 0 comentários, apesar de alcance alto (PSICOLOGIA - Rede 647 vis., Neuropsicopedagogia 543, Vagas para Psicólogos Brasil 324, FREUD EXPLICA 321). Terceiro dia seguido sem comentário com o CTA 'chamar no Messenger'. Nenhum formato superou o VAGA + 'Comenta QUERO'. Novos textos falam de logística da sessão online (celular, áudio, porta batendo): interessante, mas não pedem resposta."
     }
   ],
   "grupos_publica_direto": {
