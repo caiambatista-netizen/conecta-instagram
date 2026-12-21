@@ -1,4 +1,4 @@
-# Métricas Instagram — 2026-12-15
+# Métricas Instagram — 2026-12-21
 
 ## pessoal
 ERRO: Secret IG_TOKEN_PESSOAL não configurado
