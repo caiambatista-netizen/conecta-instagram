@@ -1,27 +1,31 @@
-# Análise diária — 19/12/2026 (22h; dados lidos às 22h30 de Brasília)
+# Análise diária — 21/12/2026 (rodada das 22h de 20/12, rodou com atraso em 21/12 ~15h de Brasília)
 
-Fonte: Biblioteca de Conteúdo 16–19/12 (166 posts, lidos em ordem crescente com rolagem real). 19/12 vai até 22h00. Públicos pelo CTA ("Messenger" = profissionais, "privado" = pacientes). O log.md segue parado em 02/12.
+Fonte: Biblioteca de Conteúdo 18–21/12, lida com rolagem real até 18/12 09h30 (19–21/12 completos; 21/12 até 14h31). 18/12 e anteriores vêm da análise de 19/12. Público pelo CTA (QUERO/Messenger = profissionais, TERAPIA/privado = pacientes). Fora da conta: ~20 posts no feed da página e ~19 posts sem CTA em grupos estrangeiros/genéricos (Greekmeds, Sophrologues, EFT Portugal…), todos com 0 comentários. O log.md segue parado em 02/12.
 
 | Dia | Público | Posts | Pendentes | Visualizações | Comentários | Coment./post |
 |---|---|---|---|---|---|---|
-| 19/12 (até 22h) | prof. | 25 | 0 | 980 | 1 | 0,04 |
-| 19/12 (até 22h) | pac. | 18 | 2 | 383 | 0 | 0 |
+| 21/12 (até 14h30) | prof. | 9 | 1* | 257 | 2 | 0,2 |
+| 21/12 (até 14h30) | pac. | 5 | 2* | 89 | 0 | 0 |
+| 20/12 | prof. | 26 | — | 8.025 | 144 | 5,5 |
+| 20/12 | pac. | 13 | — | 433 | 0 | 0 |
+| 19/12 | prof. | 25 | — | 1.824 | 5 | 0,2 |
+| 19/12 | pac. | 17 | — | 580 | 0 | 0 |
 | 18/12 | prof. | 26 | 0 | 889 | 0 | 0 |
 | 18/12 | pac. | 13 | 0 | 141 | 0 | 0 |
-| 17/12 | prof. | 30 | 2 | 2.640 | 0 | 0 |
-| 17/12 | pac. | 15 | 0 | 235 | 0 | 0 |
-| 16/12 | prof. | 26 | 2 | 2.002 | 8 | 0,3 |
-| 16/12 | pac. | 13 | 0 | 386 | 0 | 0 |
 
-**Top grupos (16–19/12):** Amigos da Psicanálise 6 · Oportunidades na área de Fonoaudiologia 2 · Neuropsicopedagogia 1 (19/12) · resto 0. Maior alcance sem comentário: PSICOLOGIA - Rede 653, PSICANÁLISE FREUD EXPLICA 346, Vagas para Psicólogos Brasil 324, Indicação de Psicólogos(as) ABCD - SP 191.
+\*Pendentes 18–21/12: Psicologia Curitiba e Região (prof.), TERAPIA DE CASAL e Maternidade Real (pac.).
 
-**Melhor texto:** "Pra quem atende adultos em psicanálise: o que muda na escuta quando alguém começa a sessão contando o que todo mundo precisa dela…" (Amigos da Psicanálise, 16/12): 6 comentários, 369 vis. Hoje: "Quem atende adultos em neuropsicopedagogia online: o que você combina se a pessoa só consegue usar o celular e o áudio começa a falhar?" (1 comentário, 223 vis.). Pacientes: 0 comentários; mais visto hoje "Se você tá procurando terapia online pra você e não sabe se dá pra manter o mesmo horário…" (93 vis.).
+**Por formato (prof., 18–21/12):** "VAGA na rede Conecta Terapias: <profissão> que atendem adultos online" + dica + "Comenta QUERO" → 20 posts, 136 coment. (**6,8/post**) · pergunta/dica + "Comenta QUERO" → 16 posts, 10 coment. (0,6) · pergunta/dica + "chamar no Messenger" → 37 posts, 5 coment. (0,14).
+
+**Top grupos (18–21/12):** ASSISTENTE SOCIAL 85 · PSICOLOGIA - Rede 26 · Assistentes Sociais do Brasil - classificados 12 · Vagas para Psicólogos Brasil 6 · Serviço Social 4 · Psicanálise para todos! 4 · NEUROCIÊNCIA E COMPORTAMENTO 3 · Neuropsicopedagogia 3.
+
+**Melhor texto:** "VAGA na rede Conecta Terapias: assistentes sociais brasileiros que atendem adultos online. Uma coisa que evita ruído no atendimento online: combine já na primeira conversa…" (ASSISTENTE SOCIAL, 20/12): 85 comentários, 3.002 vis. Pacientes: 0 comentários em 46 posts; mais visto "Depois do expediente, é fácil marcar a primeira sessão no único horário livre…" (Terapia Online, 126 vis.).
 
 Respostas a pedidos de indicação: nenhuma registrada desde 02/12.
 
 ## 3 aprendizados
-1. **4 dias quase sem comentários (17–19/12: 127 posts, 1 comentário).** Alcance existe (até 653 vis.), mas o fim "chamar no Messenger" não pede resposta. Voltar ao VAGA + "Comenta QUERO" segue sendo a prioridade nº 1.
-2. **Neuropsicopedagogia voltou a responder** (1 comentário, 775 vis. em 2 posts): manter como prioridade e testar ali o primeiro VAGA + QUERO.
-3. **Pacientes: 59 posts, 0 comentários.** Sem "Comenta TERAPIA" não há sinal para medir; testar o CTA de comentário.
+1. **O VAGA + "Comenta QUERO" voltou e destravou:** de 5 comentários em 19/12 para 144 em 20/12, com o mesmo volume de posts. Manter VAGA em todo post de profissional.
+2. **Serviço Social é o nicho novo mais quente** (ASSISTENTE SOCIAL 85, Classificados 12, Serviço Social 4). Abrir mais grupos de assistentes sociais; PSICOLOGIA - Rede respondeu ao VAGA (26) depois de semanas só com alcance.
+3. **Pacientes seguem em 0** (46 posts), mesmo com "comenta TERAPIA". Medir por Messenger/site e testar outro ângulo; não aumentar volume de pacientes sem sinal.
 
-**Config:** +1 pausado (Oportunidades em Serviço Social, Psicologia e Educação). Assistentes Sociais segue em observação. Nenhum grupo com ≥10 coment./post. Nenhuma entrada nova no log.
+**Config:** prioridade → ASSISTENTE SOCIAL, PSICOLOGIA - Rede, Assistentes Sociais do Brasil - classificados (≥10 coment./post). Pausados +2: Assistentes Sociais, Fonoaudiologia!!. textos_campeoes e aprendizados atualizados. Nenhuma entrada nova no log.

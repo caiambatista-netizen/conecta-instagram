@@ -686,6 +686,27 @@
       "link": "https://www.facebook.com/groups/indicapsicocampinaseregiao/",
       "entrou": "2026-12-02",
       "obs": "aprovado na hora (log 02/12)"
+    },
+    {
+      "nome": "ASSISTENTE SOCIAL",
+      "categoria": "assistentes sociais",
+      "prioridade": true,
+      "comentarios_por_post_18a21": 85,
+      "obs_2112": "VAGA na rede + Comenta QUERO em 20/12: 85 comentários (1 post)"
+    },
+    {
+      "nome": "PSICOLOGIA - Rede",
+      "categoria": "psicólogos",
+      "prioridade": true,
+      "comentarios_por_post_18a21": 26,
+      "obs_2112": "VAGA na rede + Comenta QUERO em 20/12: 26 comentários (1 post)"
+    },
+    {
+      "nome": "Assistentes Sociais do Brasil - classificados",
+      "categoria": "assistentes sociais",
+      "prioridade": true,
+      "comentarios_por_post_18a21": 12,
+      "obs_2112": "VAGA na rede + Comenta QUERO em 20/12: 12 comentários (1 post)"
     }
   ],
   "modelo_texto": "VAGA: {categoria} que atendem online 💚\n\nA Conecta Terapias está ampliando a rede e procura {categoria} para atender pessoas de todo o Brasil, 100% online.\n\n✅ Você define o valor da sua sessão\n✅ Conhece cada encaminhamento e decide se aceita\n✅ Sem comissão sobre os atendimentos\n\nQuer saber como participar? Comente QUERO que eu te mando o link no privado. 💚",
@@ -1423,35 +1444,45 @@
       "nome": "Oportunidades em Serviço Social, Psicologia e Educação",
       "motivo": "≥2 posts aprovados (16–19/12) e 0 comentários",
       "desde": "2026-12-19"
+    },
+    {
+      "nome": "Assistentes Sociais",
+      "motivo": "≥2 posts aprovados (18–21/12) e 0 comentários",
+      "desde": "2026-12-21"
+    },
+    {
+      "nome": "Fonoaudiologia!!",
+      "motivo": "≥2 posts aprovados (18–21/12) e 0 comentários",
+      "desde": "2026-12-21"
     }
   ],
   "textos_campeoes": {
-    "atualizado": "2026-12-19 22h analise diaria",
-    "obs": "Imitar formato/ritmo, nunca copiar. 16–19/12: 166 posts, 9 comentários (8 em 16/12, 1 em 19/12). Fim 'chamar no Messenger'/'me chama no privado' não pede resposta. Referência real segue VAGA + 'Comenta QUERO' (03/12: 16,5/post).",
+    "atualizado": "2026-12-21 analise diaria",
+    "obs": "Imitar formato/ritmo, nunca copiar. 18–21/12: VAGA na rede + 'Comenta QUERO' voltou em 20/12 e rendeu 6,8 coment./post (20 posts, 136 coment.) contra 0,1/post do fim 'chamar no Messenger'. Pacientes: 0 comentários em 46 posts.",
     "profissionais": [
       {
-        "grupo": "Amigos da Psicanálise",
-        "comentarios": 6,
-        "visualizacoes": 369,
-        "data": "2026-12-16",
-        "inicio": "Pra quem atende adultos em psicanálise: o que muda na escuta quando alguém começa a sessão contando o que todo mundo precisa dela, mas trava na hora de dizer o que ela mesma quer? Às vezes, reparar em quem aparece primeiro na frase já abre espaço pra uma conversa diferente. A Conecta Terapias reúne profissionais que atendem online."
+        "grupo": "ASSISTENTE SOCIAL",
+        "comentarios": 85,
+        "visualizacoes": 3002,
+        "data": "2026-12-20",
+        "inicio": "VAGA na rede Conecta Terapias: assistentes sociais brasileiros que atendem adultos online. Uma coisa que evita ruído no atendimento online: combine já na primeira conversa por onde a pessoa pode tirar dúvidas e quando você costuma responder. Fica mais fácil saber o que esperar e ninguém precisa mandar documento pessoal num canal que não foi combinado."
       },
       {
-        "grupo": "Oportunidades na área de Fonoaudiologia",
-        "comentarios": 2,
-        "visualizacoes": 312,
-        "data": "2026-12-16",
-        "inicio": "Fonos que atendem adultos online: o que vocês gostariam que soubesse alguém que ensaia o próprio nome antes de se apresentar, porque costuma travar logo na primeira sílaba? Muita gente nem sabe que pode começar levando só esse exemplo pra uma conversa com uma fono. Na Conecta Terapias, profissionais brasileiros atendem online."
+        "grupo": "PSICOLOGIA - Rede",
+        "comentarios": 26,
+        "visualizacoes": 1062,
+        "data": "2026-12-20",
+        "inicio": "VAGA na rede Conecta Terapias: psicólogas e psicólogos brasileiros que atendem adultos online. Na hora de montar o perfil, vale informar se os horários são no fuso de Brasília e se você atende à noite. Parece um detalhe, mas evita que alguém só descubra depois que a agenda não encaixa."
       }
     ],
     "pacientes": [
       {
-        "grupo": "TERAPIAS ON LINE OU PRESENCIAIS (PRECISO DE AJUDA )",
+        "grupo": "Terapia Online",
         "comentarios": 0,
-        "visualizacoes": 93,
-        "data": "2026-12-19",
-        "obs": "Nenhum post de pacientes com comentário em 16–19/12 (56 posts). Usado o mais visto da semana atual.",
-        "inicio": "Se você tá procurando terapia online pra você e não sabe se dá pra manter o mesmo horário toda semana, vale perguntar antes de marcar: “Se minha escala mudar, dá pra combinar outro dia? Com quanto tempo eu preciso avisar?” É mais fácil decidir quando o combinado já cabe na sua rotina."
+        "visualizacoes": 126,
+        "data": "2026-12-20",
+        "obs": "Nenhum post de pacientes com comentário em 18–21/12 (46 posts). Usado o mais visto.",
+        "inicio": "Depois do expediente, é fácil marcar a primeira sessão no único horário livre e esquecer de checar se ele funciona nas outras semanas. Antes de agendar terapia online, vale perguntar se existe horário fixo, se dá pra alternar a cada semana e com quanto tempo você pode remarcar. A Conecta Terapias ajuda adultos a encontrar profissionais que atendem online."
       }
     ]
   },
@@ -1655,6 +1686,14 @@
     {
       "data": "2026-12-19",
       "texto": "19/12 (até 22h): 43 posts (25 prof. + 18 pac.), 1 comentário (Neuropsicopedagogia, 223 vis., texto de 'áudio falhando no celular'). 4º dia sem tração com CTA Messenger; nenhum formato superou o VAGA + 'Comenta QUERO'. +1 pausado: Oportunidades em Serviço Social, Psicologia e Educação."
+    },
+    {
+      "data": "2026-12-21",
+      "texto": "20/12: a volta do 'VAGA na rede Conecta Terapias: <profissão> que atendem adultos online' + dica prática + 'Comenta QUERO' rendeu 6,8 coment./post (20 posts, 136 coment.; ASSISTENTE SOCIAL 85, PSICOLOGIA - Rede 26, Assistentes Sociais do Brasil - classificados 12). Pergunta/dica + 'Comenta QUERO' sem VAGA: 0,6/post (16 posts). Pergunta/dica + 'chamar no Messenger' (18–19/12): 0,14/post. Nenhum formato superou o VAGA. Serviço Social é o nicho novo mais quente. Pacientes: 0 comentários em 46 posts, mesmo com 'comenta TERAPIA' (17 posts)."
+    },
+    {
+      "data": "2026-12-21",
+      "texto": "Em 20–21/12 apareceram ~20 posts sem CTA da Conecta em grupos estrangeiros/genéricos (Greekmeds, Riabilitazione Psichiatrica, Sophrologues, EFT Portugal, 'jair Soares') e ~20 posts no feed da página, todos com 0 comentários. Não estão no log: conferir com o Caiam se é outra ferramenta; grupos estrangeiros não servem (Conecta é Brasil)."
     }
   ],
   "grupos_publica_direto": {
